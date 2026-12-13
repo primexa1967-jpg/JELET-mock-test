@@ -73,7 +73,7 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 <section class="hero"><p>PRIMEXA Learning Series · JELET Mathematics · Chapter 1</p>
 <h1>Matrices up to Order 3</h1>
 <p>Step-by-step concepts → worked examples → historical-paper intake status → four-option chapter test → score and corrections for incorrect answers only.</p>
-<p><strong>Provenance:</strong> This chapter now combines PRIMEXA-authored foundations with three verified-answer JELET 2024 Matrices questions. Original exam/year and source references are identified beside the historical questions; no unverified repetition is claimed.</p>
+<p><strong>Provenance:</strong> This chapter now combines PRIMEXA-authored foundations with three verified-answer JELET 2024 questions and one NTA-keyed JEE Main 2022 question. Original exam/year and source references are identified beside the historical questions; no unverified repetition is claimed.</p>
 <progress id="progress" max="11" value="0" aria-label="Guided learning progress"></progress><p id="progressText">Checking access…</p></section>
 <section class="panel" id="gate" role="status" aria-live="polite">Checking JELET enrolment and lesson content…</section>
 <div id="app" hidden>
@@ -99,15 +99,15 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 </section>
 <section id="sourceStatus" class="panel" hidden>
 <h2>Previous-year question intake — Matrices</h2>
-<p class="notice">JELET 2024 Paper I, Set A: Matrices Q1–Q3 have been checked against the WBJEEB final answer key and independently solved. These three original past-exam problems are part of the chapter test. Repetition years remain unverified. Other archived paper questions are still pending.</p>
+<p class="notice">Four historical questions are now included: JELET 2024 Paper I Set A Matrices Q1–Q3 and JEE Main 2022 Paper 1 (28 June Shift 1, Mathematics Q4, NTA item 174). All four have their original source and answer-key references. Repetition years remain unverified. Other archived paper questions are still pending.</p>
 <p>The separate research archive tracks exam, year, paper, question number, subject, chapter, exact/equivalent repeats and similar concepts. Once a historical question is independently verified and approved for student delivery, it can enter the four-option test.</p>
 <p><a href="jee-main-papers.html">View JEE Main 2015–2025 PDFs</a> · <a href="math-papers.html">View JELET historical papers</a></p>
-<div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start 15-question chapter test</button></div>
+<div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start 16-question chapter test</button></div>
 </section>
 <section id="testing" class="panel" hidden>
 <h2>Chapter MCQ Test — four options</h2>
 <p>Choose one answer for each question. Correct answers and explanations are <strong>not displayed until final submission</strong>.</p>
-<p class="notice">This chapter test combines 12 PRIMEXA-authored foundation questions (Q1–Q12) and 3 JELET 2024 verified-answer historical questions (Q13–Q15). Each historical question is identified by exam/year/paper. Repetition status remains unverified.</p>
+<p class="notice">This chapter test combines 12 PRIMEXA-authored foundation questions (Q1–Q12), 3 JELET 2024 historical questions (Q13–Q15) and 1 JEE Main 2022 NTA-keyed question (Q16). Each historical question is identified by exam/year/paper. Repetition status remains unverified.</p>
 <p id="testProgress" class="muted"></p>
 <div id="testQuestion"></div>
 <div class="buttons"><button type="button" class="secondary" id="previousQuestion">Previous question</button><button type="button" class="primary" id="nextQuestion">Next question</button><button type="button" class="primary" id="submitTest" hidden>Submit and evaluate</button></div>
@@ -213,13 +213,14 @@ try{
  const {data,error}=await client.from('lessons').select('title,content').eq('published',true).eq('title','Matrices up to Order 3 — Interactive Lesson & MCQ').single();
  if(error||!data)throw Error('Chapter content unavailable');
  sections=data.content?.sections;questions=data.content?.practice;
- if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length!==15)throw Error('Chapter content is incomplete.');
- // The first 12 formative questions are PRIMEXA-authored. The last three are cross-checked JELET 2024 Set A questions.
+ if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length!==16)throw Error('Chapter content is incomplete.');
+ // The first 12 questions are PRIMEXA originals; historical items Q13–Q15 are JELET 2024 and Q16 is NTA JEE Main 2022.
  // Never attach a historical exam or repeat-year label to the original practice questions.
  if(!questions.every(q=>typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&q.o.every(x=>typeof x==='string')&&
    Number.isInteger(q.a)&&q.a>=0&&q.a<4&&typeof q.e==='string'))throw Error('Four-option MCQ integrity check failed.');
  if(!questions.slice(0,12).every(q=>!q.provenance || q.provenance.verified!==true))throw Error('Original practice cannot claim a past-paper source.');
- if(!questions.slice(12).every(q=>q.provenance?.verified===true&&q.provenance.exam==='JELET'&&q.provenance.year===2024&&q.provenance.sourceUrl?.startsWith('https://cdnbbsr.s3waas.gov.in/')))throw Error('Historical question source verification metadata missing.');
+ if(!questions.slice(12,15).every(q=>q.provenance?.verified===true&&q.provenance.exam==='JELET'&&q.provenance.year===2024&&q.provenance.sourceUrl?.startsWith('https://cdnbbsr.s3waas.gov.in/')))throw Error('JELET source metadata missing.');
+ if(!questions.slice(15).every(q=>q.provenance?.verified===true&&q.provenance.exam==='JEE Main'&&q.provenance.year===2022&&q.provenance.sourceUrl?.startsWith('https://nta.ac.in/Download/ExamPaper/')))throw Error('JEE Main NTA source metadata missing.');
  $('gate').textContent='Student access verified: '+user.email+'. Guided lesson and practice are available.';
  animation=mountMatricesAnimation({container:$('matrixAnimation'),topicIndex:0});
  $('app').hidden=false;renderTopic();
