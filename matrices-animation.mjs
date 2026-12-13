@@ -46,7 +46,7 @@ const guide=[
  {lead:'Check the dimensions first.',matrices:[matrix('A · 2 × 3',[[1,2,3],[4,5,6]])],detail:'A has 2 rows and 3 columns.'},
  {lead:'Check the partner matrix.',matrices:[matrix('B · 3 × 4',[[1,0,0,2],[0,1,0,1],[0,0,1,3]],[[0,0],[1,1],[2,2]],'amber')],detail:'B has 3 rows and 4 columns. Inner dimensions both equal 3.'},
  {lead:'Conclude AB shape.',matrices:[matrix('AB · 2 × 4 (shape)',[['•','•','•','•'],['•','•','•','•']],[], 'green')],detail:'AB exists with size 2 × 4. BA is not defined because 4 ≠ 2.'},
- {lead:'Exam-method example · Find matrix rank.',matrices:[matrix('Practice matrix',[[1,0,2],[3,-1,4],[2,0,4]],[[0,0],[2,0],[0,2],[2,2]],'amber')],detail:'This is an original worked example. Row 3=2×row 1, and row 2 is independent, so the rank is 2.'},
+ {lead:'Exam-method example · Test a symmetric matrix.',matrices:[matrix('A = Aᵀ',[[2,5],[5,7]],[[0,1],[1,0]],'amber')],detail:'This original example is symmetric because its two off-diagonal entries are equal. Symmetry and transpose are part of the Matrices chapter.'},
  {lead:'Exam-method example · Identify a nilpotent part.',matrices:[matrix('N = A − I',[[0,2],[0,0]],[[0,1]],'amber')],detail:'For the original example A=[[1,2],[0,1]], N²=0. Use the binomial expansion for (I+N)ᵏ.'},
  {lead:'Exam-method example · General matrix power.',matrices:[matrix('Aᵏ', [['1','2k'],['0','1']],[[0,0],[0,1],[1,1]],'green')],detail:'With N²=0, (I+N)ᵏ=I+kN, giving the displayed original example.'},
  {lead:'Exam-method example · Orthogonal matrices.',matrices:[matrix('AᵀA = I', [['1','0'],['0','1']],[[0,0],[1,1]],'green')],detail:'A real orthogonal matrix has determinant +1 or −1. Test the determinant and invertibility conditions in a separate MCQ.'}]}
