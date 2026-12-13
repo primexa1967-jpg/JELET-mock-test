@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JELET 2026 Subject Syllabus | PRIMEXA JELET</title><meta name="description" content="JELET 2026 subject and chapter syllabus outline with official WBJEEB bulletin references."><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:#eef7ff;color:#162753}header{background:#1745c7;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header a{color:white}main{max-width:1100px;margin:auto;padding:22px}.hero{background:linear-gradient(110deg,#1f55da,#06a3a5);color:#fff;padding:28px;border-radius:18px}h1{line-height:1.16;margin-top:4px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}.panel{background:white;border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 4px 18px #16275316;border-top:5px solid #ffbb17}.panel:nth-child(even){border-top-color:#05a9ad}.notice{padding:14px;background:#fff1b9;border-radius:12px}button,.btn{background:#ffd33d;border:0;color:#17264a;padding:10px 15px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}a{color:#1745c7}ol{padding-left:24px}li{margin:6px 0}[hidden]{display:none!important}small{color:#516681}
+</style></head><body><header><strong>PRIMEXA JELET · 2026 Syllabus</strong><nav><a href="index.html">Home</a> · <a href="student.html">Student Dashboard</a></nav></header><main><section class="hero"><p>JELET 2026 · Engineering and Technology · Paper I</p><h1>Subject and Chapter Navigation</h1><p>Follow the official syllabus, study chapter by chapter and prepare for the final mock exam after comprehensive practice.</p><a class="btn" href="https://wbjeeb.nic.in/jelet/" target="_blank" rel="noopener noreferrer">Official JELET website</a></section>
+<section class="notice"><strong>2026 reference only.</strong> The authoritative syllabus is Appendix 5 of the <a href="https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/20260318287108702.pdf#page=23" target="_blank" rel="noopener noreferrer">official information bulletin (PDF)</a>. Displayed chapter headings are a navigation outline, not a substitute for complete official topic descriptions.</section>
+<section id="subjects" class="grid" aria-label="JELET subjects"><div class="panel">Loading syllabus from JELET database...</div></section>
+<section class="panel"><h2>Learning order</h2><p>Interactive learning and MCQs → Previous-year papers → Comprehensive interactive practice → Final JELET mock examination. A common doubt-clearing window is accessible throughout.</p><a href="doubts.html">Open Common Doubt Clearing</a></section>
+</main>
+<script type="module">
+const root=document.getElementById('subjects');
+const official='https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/20260318287108702.pdf#page=23';
+try{
+ const response=await fetch('./student-config.json',{cache:'no-store'});if(!response.ok)throw Error('Configuration unavailable');
+ const c=await response.json();const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
+ const supabase=createClient(c.supabaseUrl,c.supabaseAnonKey);
+ const [a,b]=await Promise.all([supabase.from('subjects').select('id,name,sort_order').order('sort_order'),supabase.from('chapters').select('id,subject_id,title,sort_order').eq('published',true).order('sort_order')]);
+ if(a.error||b.error)throw Error((a.error||b.error).message);
+ root.replaceChildren();
+ for(const sub of a.data||[]){
+  const article=document.createElement('article');article.className='panel';
+  const heading=document.createElement('h2');heading.textContent=sub.name;article.append(heading);
+  const chapters=(b.data||[]).filter(x=>x.subject_id===sub.id);
+  if(chapters.length){const ol=document.createElement('ol');for(const ch of chapters){const li=document.createElement('li');li.textContent=ch.title;ol.append(li)}article.append(ol)}
+  else {const p=document.createElement('p');p.textContent='Detailed chapter navigation is being verified against the 2026 official syllabus. Refer to Appendix 5 meanwhile.';article.append(p)}
+  const link=document.createElement('a');link.href=official;link.textContent='Read official full syllabus (PDF)';link.target='_blank';link.rel='noopener noreferrer';article.append(link);root.append(article);
+ }
+}catch(e){root.replaceChildren();const p=document.createElement('p');p.className='panel';p.textContent='The chapter database is temporarily unavailable. Please use the official syllabus PDF.';const a=document.createElement('a');a.href=official;a.textContent='Official 2026 syllabus PDF';p.append(document.createElement('br'),a);root.append(p)}
+</script></body></html>
