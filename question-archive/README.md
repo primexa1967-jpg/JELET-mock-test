@@ -181,6 +181,12 @@ The source pool has been expanded using official websites plus independently rea
 
 **Limits:** This is not a complete 2015–2025 exam scan. Other official JELET PDFs (including 2017/2018 scanned files) were found and opened but had zero readable text; their image screenshot service failed, so do not claim their questions classified. Individual NTA shift-wise paper scans, the full chapter's repeats, original paper-page images and authenticated end-to-end browser QA remain unfinished. Continue one verified question/page at a time.
 
+## Guided lesson versus MCQ test — explicit separation
+
+Owner instruction (13 December 2026): **Do NOT place four-option multiple-choice questions inside the guided lesson.** Guided instruction contains animated explanations, formulas, standalone worked problems and original exam/year/source references only. The guided historical preview deliberately omits every option list. A standalone chapter test contains **up to 50 four-option MCQs**, allowing question-by-question navigation; it reveals correct answers only for incorrect or unanswered submissions after final evaluation.
+
+The Matrices test has been expanded to **50 distinct four-option questions**: twelve original foundation items, six sourced/answer-checked historical JELET/JEE Main items, and thirty-two newly authored PRIMEXA practice items. Every historic item identifies the paper and year; no fabricated repeat years. The complete 2015–2025 paper scan is still pending. Source-code parse and guided/test separation checks passed; authenticated browser QA and production deployment remain pending.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
