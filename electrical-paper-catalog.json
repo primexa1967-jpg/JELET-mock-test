@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-13",
+  "subject": "Electrical & Electronics Fundamentals",
+  "range": "2015–2025 only; JELET 2026 deliberately blank",
+  "description": "Official JELET Engineering and Technology Paper I PDFs containing Fundamentals of Electrical and Electronics Engineering questions.",
+  "limitations": [
+    "2015–2025 only. No 2026 question-paper entry is shown at the owner's request.",
+    "These are original JELET full-paper PDFs; they are not Electrical & Electronics-only extracted files.",
+    "The official archive lists the available JELET Engineering/Technology years; missing years are not invented.",
+    "A recorded URL does not guarantee the external host is currently reachable; live downloads require a browser test."
+  ],
+  "papers": [
+    {
+      "exam": "JELET",
+      "year": 2025,
+      "title": "JELET 2025 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512161802442791.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2024,
+      "title": "JELET 2024 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120234.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2023,
+      "title": "JELET 2023 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2022,
+      "title": "JELET 2022 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111591-3.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2021,
+      "title": "JELET 2021 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111536-1.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2019,
+      "title": "JELET 2019 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111582-1.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2018,
+      "title": "JELET 2018 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111538-1.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    },
+    {
+      "exam": "JELET",
+      "year": 2017,
+      "title": "JELET 2017 Engineering & Technology Paper I — Electrical & Electronics questions included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111594.pdf",
+      "pdfType": "Official JELET Engineering & Technology Paper I, including Fundamentals of Electrical & Electronics Engineering questions; full original PDF, not subject-only extraction",
+      "official": true,
+      "subject": "Electrical & Electronics Fundamentals"
+    }
+  ]
+}
