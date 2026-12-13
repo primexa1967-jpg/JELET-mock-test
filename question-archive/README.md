@@ -1,5 +1,18 @@
 # PRIMEXA JELET — historical question archive
 
+## Engineering entrance examination standard — required quality gate (13 December 2026)
+
+PRIMEXA JELET is an **engineering entrance examination preparation course**, not a beginner-only matrix demonstration. Maintain the syllabus-aligned academic standard even when animations are highly guided.
+
+- **Teach rigorously:** correct mathematical notation, derivations where syllabus-relevant, dimension checks, definitions, worked calculations and reasoned solutions. Animation supports the explanation but does not replace its content.
+- **Progression:** foundational concept → intermediate application → exam-level reasoning and mixed problems. Label original teaching examples honestly; avoid passing easy warm-ups off as representative historical JELET/JEE Main difficulty.
+- **Source control:** historical assessment questions only from verified JELET and JEE Main papers in the 2015–2025 archive; keep JEE Advanced and WBJEE set aside. Do not invent original exam years or repetition counts.
+- **Question standards:** meaningful four-option distractors and a verified unique answer for each four-option single-answer test; identify multi-correct original-paper items separately and do not silently transform them into single-answer historical items.
+- **Student labels:** original exam/year beside each historical question; confirmed exact repetition, equivalent variation and similar concepts, each with the actual exam and years. Display a repeated question once within its chapter while retaining the original source appearances.
+- **Assessment behavior:** no correct options displayed while taking the chapter test. At the end show score and, for wrong/unanswered responses only, the correct option and full solution.
+- **Release gate:** review conceptual accuracy, all calculations and options, year/source/answer-key provenance, four-option validity, chapter alignment, animation accessibility, authenticated access and browser behavior before deployment. Until those checks pass, do not claim engineering-exam readiness.
+- **Current Matrices state:** eleven guided concepts and animations plus twelve *original* four-option formative questions. Historical Matrices questions have not yet been answer-verified, so this is not a complete historical entrance-level bank.
+
 ## ACTIVE COURSE QUESTION SCOPE — OWNER DECISION (13 December 2026)
 
 **Only JELET and JEE Main previous-year questions may be selected for NEW JELET chapter MCQs, interactive practice and revision.** JEE Advanced is **set aside, not deleted**. WBJEE is likewise not part of the active two-exam selection; preserve both exams' originals in the historical source archive and existing PDF reference library.
