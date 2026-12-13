@@ -58,7 +58,7 @@ function renderSuggestions(){
    const overlap=hit/Math.max(tokens.length,1);
    const exact=d.question&&d.question.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()===norm;
    const relatedChapter=chosen&&String(d.chapterId)===chosen;
-   return {...d,score:overlap+(exact?3:0)+(relatedChapter?.2:0),exact};
+   return {...d,score:overlap+(exact?3:0)+(relatedChapter ? 0.2 : 0),exact};
  }).filter(d=>d.score>=0.5||d.exact).sort((a,b)=>b.score-a.score).slice(0,5);
  if(!scored.length){txt(status,'No adequately matching published material found. Submit your question for administrator review.');return}
  txt(status,'These are matches from published JELET study materials and verified notices, not a generated AI answer. Check the source before relying on a match.');
