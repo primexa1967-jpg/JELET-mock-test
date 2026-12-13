@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Common Doubt Clearing | PRIMEXA JELET</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eef7ff;color:#14254e;font:16px/1.55 system-ui,sans-serif}header{background:#1847c7;color:white;padding:18px 5%}header a{color:#fff}main{max-width:950px;margin:auto;padding:20px}.panel{background:white;border-radius:16px;margin:18px 0;padding:22px;box-shadow:0 4px 18px #142e4d16}h1{line-height:1.2}h2{color:#047f8b}textarea,input,select{display:block;width:100%;border:1px solid #9aacbe;border-radius:9px;padding:12px;margin:7px 0 15px;font:inherit}button{border:0;background:#1745c7;color:white;padding:12px 18px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer}button:disabled{opacity:.6;cursor:default}.note{background:#fff1b3;padding:12px;border-radius:10px}.entry{padding:15px 0;border-top:1px solid #dbe6f3;overflow-wrap:anywhere}.answer{background:#ddf8ef;border-radius:10px;padding:12px}.pending{color:#775b00}small{color:#53677d}[hidden]{display:none!important}</style></head>
+<body><header><strong>PRIMEXA JELET · Common Doubt Clearing</strong> &nbsp; <a href="student.html">Student dashboard</a> &nbsp; <a href="index.html">Home</a></header><main>
+<section class="panel"><h1>Ask a question</h1><p class="note">One doubt-clearing system covers all JELET subjects and chapters. You must be signed in and enrolled to submit.</p><p id="identity" role="status">Checking secure login...</p><form id="askForm" hidden><label>Related chapter (optional)<select id="chapter"><option value="">General JELET question</option></select></label><label>Your question<textarea id="question" rows="5" minlength="10" maxlength="3000" required placeholder="Write the exact concept or numerical step you need explained. Do not include personal contact details."></textarea></label><button type="submit" id="submit">Submit doubt</button></form><p id="message" role="status" aria-live="polite"></p></section>
+<section class="panel"><h2 id="listTitle">My questions and answers</h2><div id="list"><p>Sign in to view your doubts.</p></div><button id="refresh" hidden>Refresh questions</button></section></main>
+<script type="module">
+const $=id=>document.getElementById(id);let client,user,admin=false,enrolled=false;
+function txt(el,s){el.textContent=s}function error(e){txt($('message'),e?.message||String(e))}
+try{
+  const conf=await fetch('./student-config.json',{cache:'no-store'});if(!conf.ok)throw Error('Site authentication configuration unavailable');
+  const cfg=await conf.json();const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
+  client=createClient(cfg.supabaseUrl,cfg.supabaseAnonKey);
+  const result=await client.auth.getUser();user=result.data.user;if(result.error||!user)throw Error('Please sign in through the student dashboard first.');
+  const [ar,er,chap]=await Promise.all([client.rpc('is_jelet_admin'),client.rpc('jelet_enrolled'),client.from('chapters').select('id,title,subject_id').eq('published',true).order('sort_order')]);
+  if(ar.error||er.error)throw Error('Account permissions could not be verified');
+  admin=ar.data===true;enrolled=er.data===true;
+  txt($('identity'),user.email+(admin?' · Administrator':enrolled?' · Enrolled':' · Enrolment inactive'));
+  if(!chap.error){for(const c of chap.data||[]){const o=document.createElement('option');o.value=c.id;o.textContent=c.title;$('chapter').append(o)}}
+  if(enrolled||admin){$('askForm').hidden=false;$('refresh').hidden=false;}
+  else txt($('message'),'Your account has no active enrolment. You cannot submit questions.');
+  if(admin)txt($('listTitle'),'All submitted doubts — administrator view');
+  await load();
+}catch(e){txt($('identity'),e.message||'Login unavailable');}
+async function load(){
+  if(!client||!user||!(admin||enrolled))return;
+  txt($('list'),'Loading questions...');
+  let query=client.from('doubts').select('id,question,chapter_id,created_at,user_id').order('created_at',{ascending:false}).limit(100);
+  if(!admin)query=query.eq('user_id',user.id);
+  const {data,error:loadError}=await query;if(loadError){txt($('list'),'Unable to load doubts: '+loadError.message);return}
+  const target=$('list');target.replaceChildren();
+  if(!data.length){txt(target,'No questions submitted yet.');return}
+  const ids=data.map(d=>d.id);
+  const answers=await client.from('doubt_answers').select('doubt_id,answer,updated_at').in('doubt_id',ids);
+  const amap=new Map((answers.data||[]).map(a=>[a.doubt_id,a]));
+  for(const d of data){
+    const box=document.createElement('div');box.className='entry';
+    const title=document.createElement('strong');title.textContent=d.question;box.append(title);
+    const meta=document.createElement('p');const date=new Date(d.created_at);
+    meta.textContent=(Number.isNaN(date.valueOf())?'':date.toLocaleDateString())+(admin?' · Submitted by '+d.user_id:'');box.append(meta);
+    const answer=amap.get(d.id),p=document.createElement('p');p.className=answer?'answer':'pending';p.textContent=answer?'Answer: '+answer.answer:'Awaiting admin response';box.append(p);
+    if(admin){
+      const area=document.createElement('textarea');area.rows=3;area.maxLength=5000;area.placeholder='Write a clear answer for the student';area.value=answer?.answer||'';
+      const button=document.createElement('button');button.textContent=answer?'Update answer':'Publish answer';
+      button.onclick=async()=>{
+        if(area.value.trim().length<2){error(new Error('Enter an answer first.'));return}
+        button.disabled=true;
+        const res=await client.from('doubt_answers').upsert({doubt_id:d.id,answer:area.value.trim()},{onConflict:'doubt_id'});
+        button.disabled=false;if(res.error){error(res.error);return}txt($('message'),'Answer saved.');await load();
+      };
+      box.append(area,button);
+    }
+    target.append(box);
+  }
+}
+$('askForm').onsubmit=async(e)=>{
+  e.preventDefault();if(!user||!(enrolled||admin))return;
+  const question=$('question').value.trim();if(question.length<10){txt($('message'),'Please write at least 10 characters.');return}
+  $('submit').disabled=true;
+  const values={user_id:user.id,question,chapter_id:$('chapter').value?Number($('chapter').value):null};
+  const result=await client.from('doubts').insert(values);
+  $('submit').disabled=false;if(result.error){error(result.error);return}
+  $('question').value='';txt($('message'),'Your question has been submitted.');await load();
+};
+$('refresh').onclick=load;
+</script></body></html>
