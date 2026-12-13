@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "source": "Official-paper links from PRIMEXA JELET four subject catalogues",
+  "as_of": "2026-12-13",
+  "scope": "2015–2025; JELET 2026 intentionally excluded",
+  "description": "PDF-level source audit; not a completed question extraction. Subject tags indicate catalog inclusion, not page-level verification.",
+  "record_count": 44,
+  "source_papers": [
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2025,
+      "title": "JEE Advanced 2025 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2025,
+      "title": "JEE Advanced 2025 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2024_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2024,
+      "title": "JEE Advanced 2024 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2024_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2024,
+      "title": "JEE Advanced 2024 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2023_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2023,
+      "title": "JEE Advanced 2023 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2023_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2023,
+      "title": "JEE Advanced 2023 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2022_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2022,
+      "title": "JEE Advanced 2022 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2022_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2022,
+      "title": "JEE Advanced 2022 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2021_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2021,
+      "title": "JEE Advanced 2021 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2021_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2021,
+      "title": "JEE Advanced 2021 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2020_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2020,
+      "title": "JEE Advanced 2020 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2020_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2020,
+      "title": "JEE Advanced 2020 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2019_1_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2019,
+      "title": "JEE Advanced 2019 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2019_2_English.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2019,
+      "title": "JEE Advanced 2019 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2018_1.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2018,
+      "title": "JEE Advanced 2018 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2018_2.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2018,
+      "title": "JEE Advanced 2018 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2017_1.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2017,
+      "title": "JEE Advanced 2017 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2017_2.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2017,
+      "title": "JEE Advanced 2017 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2016_1.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2016,
+      "title": "JEE Advanced 2016 — Paper 1 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2016_2.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2016,
+      "title": "JEE Advanced 2016 — Paper 2 (English)",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2015_1.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2015,
+      "title": "JEE Advanced 2015 — Paper 1",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://jeeadv.ac.in/past_qps/2015_2.pdf",
+      "exam": "JEE Advanced",
+      "exam_year": 2015,
+      "title": "JEE Advanced 2015 — Paper 2",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512161802442791.pdf",
+      "exam": "JELET",
+      "exam_year": 2025,
+      "title": "JELET 2025 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120234.pdf",
+      "exam": "JELET",
+      "exam_year": 2024,
+      "title": "JELET 2024 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf",
+      "exam": "JELET",
+      "exam_year": 2023,
+      "title": "JELET 2023 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111591-3.pdf",
+      "exam": "JELET",
+      "exam_year": 2022,
+      "title": "JELET 2022 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111536-1.pdf",
+      "exam": "JELET",
+      "exam_year": 2021,
+      "title": "JELET 2021 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111582-1.pdf",
+      "exam": "JELET",
+      "exam_year": 2019,
+      "title": "JELET 2019 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111538-1.pdf",
+      "exam": "JELET",
+      "exam_year": 2018,
+      "title": "JELET 2018 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111594.pdf",
+      "exam": "JELET",
+      "exam_year": 2017,
+      "title": "JELET 2017 Engineering & Technology Paper I",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Electrical & Electronics Fundamentals"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/20251222595727398.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2025,
+      "title": "WBJEE 2025 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512291816246835.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2025,
+      "title": "WBJEE 2025 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120291.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2024,
+      "title": "WBJEE 2024 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024121353.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2024,
+      "title": "WBJEE 2024 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/01/2024010970.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2023,
+      "title": "WBJEE 2023 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/01/2024010974.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2023,
+      "title": "WBJEE 2023 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111533-3.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2022,
+      "title": "WBJEE 2022 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111596.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2022,
+      "title": "WBJEE 2022 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111570.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2020,
+      "title": "WBJEE 2020 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111597.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2020,
+      "title": "WBJEE 2020 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111546.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2019,
+      "title": "WBJEE 2019 Mathematics",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111547.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2019,
+      "title": "WBJEE 2019 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111515.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2015,
+      "title": "WBJEE 2015 Mathematics paper",
+      "subjects": [
+        "Mathematics"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    },
+    {
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111527-2.pdf",
+      "exam": "WBJEE",
+      "exam_year": 2015,
+      "title": "WBJEE 2015 Physics & Chemistry",
+      "subjects": [
+        "Physics",
+        "Chemistry"
+      ],
+      "review_status": "indexed_unverified",
+      "pages_scanned": 0,
+      "questions_identified": 0,
+      "answers_verified": 0
+    }
+  ]
+}
