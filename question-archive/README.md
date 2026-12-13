@@ -102,6 +102,20 @@ Beside-question label template:
 
 Do not expose unreviewed question content via public JSON, unauthenticated JS imports, GitHub Pages, downloadable student files or a browser-accessible Supabase table.
 
+## JELET 2023 Paper I — first full question-number intake (13 December 2026)
+
+WBJEEB original document: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf` — 24 PDF pages, 100 question-number slots. The official old-paper listing confirms the paper and 2023 year.
+
+- Mathematics: Q1–40; Q1–30 category 1, Q31–40 category 2.
+- Physics: Q41–70; Q41–65 category 1, Q66–70 category 2.
+- Chemistry: Q71–90; Q71–85 category 1, Q86–90 category 2.
+- Fundamentals of Electrical & Electronics: Q91–100; category 1.
+- All 100 source slots were inserted in `jelet_question_archive.question_items`, **53 provisionally assigned to syllabus chapters by inspected PDF text**, 47 awaiting chapter review.
+- **Not yet done:** every-page visual scan (the remote screenshot tool could not render the original PDF), original mathematical/diagram transcription, answer-key verification, cross-year duplication check, student-safe delivery, and MCQ publication.
+- The `scan_progress` register deliberately has `scanned_pages=0` because selective PDF text inspection is **not** a complete page-by-page visual audit. `identified_questions=100` means numbered placeholders, **not 100 fully extracted questions**.
+- **Exact source year labels** must read `JELET · 2023` for all these 100 records; do not attach repetition years without cross-paper comparison.
+- The current active exam scope remains **JELET and JEE Main only**. Earlier JEE Advanced and WBJEE references remain archived but excluded from active student practice.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
