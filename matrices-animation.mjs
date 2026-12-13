@@ -49,7 +49,7 @@ const guide=[
  {lead:'Exam-method example · Find matrix rank.',matrices:[matrix('Practice matrix',[[1,0,2],[3,-1,4],[2,0,4]],[[0,0],[2,0],[0,2],[2,2]],'amber')],detail:'This is an original worked example. Row 3=2×row 1, and row 2 is independent, so the rank is 2.'},
  {lead:'Exam-method example · Identify a nilpotent part.',matrices:[matrix('N = A − I',[[0,2],[0,0]],[[0,1]],'amber')],detail:'For the original example A=[[1,2],[0,1]], N²=0. Use the binomial expansion for (I+N)ᵏ.'},
  {lead:'Exam-method example · General matrix power.',matrices:[matrix('Aᵏ', [['1','2k'],['0','1']],[[0,0],[0,1],[1,1]],'green')],detail:'With N²=0, (I+N)ᵏ=I+kN, giving the displayed original example.'},
- {lead:'Exam-method example · Orthogonal matrices.',matrices:[matrix('AᵀA = I', [['1','0'],['0','1']],[[0,0],[1,1]],'green')],detail:'A real orthogonal matrix has determinant +1 or −1. Test the determinant and invertibility conditions in a separate MCQ.'}}]}
+ {lead:'Exam-method example · Orthogonal matrices.',matrices:[matrix('AᵀA = I', [['1','0'],['0','1']],[[0,0],[1,1]],'green')],detail:'A real orthogonal matrix has determinant +1 or −1. Test the determinant and invertibility conditions in a separate MCQ.'}]}
 ];
 const el=(tag,className,text)=>{const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=String(text);return node};
 export function mountMatricesAnimation({container,topicIndex=0,onFrameChange}={}){
