@@ -130,6 +130,16 @@ WBJEEB original document: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b9
 
 The original Matrices chapter data is not historical-paper data. Until a JELET or JEE Main original problem has a verified source, question, four responses and official answer key, do not relabel PRIMEXA original questions as past-exam questions. The private `active_practice_ready_questions` pool currently has **0 approved historical questions**. The student UI already supports the exam/year/repetition metadata for the future approved pool, but production historical test delivery needs a server-side authenticated implementation and browser testing. Do not claim historical paper questions are included in the current MCQ set.
 
+## Animated guided Matrices lesson — added 13 December 2026
+
+- `matrices-animation.mjs`: eleven topic-specific, three-frame original animated demonstrations tied to the eleven live Matrices lesson sections (33 guided animation frames total).
+- `matrices.html`: embeds the diagrams after each concept. Color semantics: **blue** highlights selected entries, **amber** highlights calculation/working, **green** highlights results.
+- Controls: Previous animation, Next animation, Play/Pause autoplay (1.8 seconds per step), Restart. Automatically resets to frame 1 on topic change, and stops playback when the student leaves the lesson or browser tab.
+- Accessibility: readable static concept text and worked examples, keyboard-operable controls, manual stepping, and disabled autoplay under `prefers-reduced-motion`. The animated graphics are original educational diagrams, not purported historic exam images.
+- All 11 examples are Matrices topics: order/entries, types, addition, multiplication, transpose, determinant/inverse, 3×3 adjugate, eigenvalues, Cayley–Hamilton, diagonalisation and dimensional checks.
+- Four-option assessment remains unchanged: students can modify their selection before evaluation, then see *only* incorrect/unanswered items' correct answers at the end. Current 12 practice MCQs are original material; confirmed JELET/JEE Main repetition labels will be applied only when verified historical questions become available.
+- **Verification completed:** source/module JS parse, 11 storyboard sections, control wiring, source-label guard and evaluation logic structural checks. **Not yet done:** live authenticated browser acceptance test or deployment to production.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
