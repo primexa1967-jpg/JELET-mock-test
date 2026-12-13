@@ -18,7 +18,7 @@ JEE Main **Paper 1 (B.E./B.Tech)** is a required source for Mathematics, Physics
 
 Audit every available official Paper 1 exam date/shift and match the final official answer key by question ID. Include both MCQs and numerical-response questions; preserve their real format. Every question must carry exam/year/session/shift/question ID, subject and JELET chapter mapping, source-page reference, key status, and duplicate-repetition relationships. Out-of-syllabus problems are retained in the research archive but excluded from JELET student practice.
 
-**Current status:** JEE Main year-coverage records created; **zero official question-paper PDFs individually verified and zero questions extracted**. Do not create an empty MCQ, synthesize "previous-year" questions, or claim the JEE Main backlog complete. This requirement precedes all student-bank and mock releases.
+**Current status (13 Dec 2026):** JEE Main year-coverage records exist for 2015–2025. The separate `jee-main-pdf-catalog.json` now contains **11 candidate viewable third-party PDF copies, one for each year**, and the private database also lists 11 distinct JEE Main candidate sources. These files are **not authenticated original CBSE/NTA PDFs**, and original paper/official answer key audits remain pending. **Five question-location records** have been tagged as initial subject/chapter examples (2015: 2, 2016: 1, 2017: 1, 2025: 1), with no complete question transcription or verified key. None is ready for practice. Do not manufacture previous-year questions or claim the backlog complete. This requirement precedes all student-bank and mock releases.
 
 ## Required scan procedure for each one of the 44 PDFs
 
