@@ -187,13 +187,27 @@
       "archive": "https://admission.aglasem.com/jee-main-2022-question-paper/",
       "archive_type": "third_party_year_paper_index",
       "official_question_pdf_urls": [
-        "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf"
+        "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf",
+        "https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf"
       ],
       "pdf_url_verified": true,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
       "available_pdf_copies": [
+        {
+          "year": 2022,
+          "date": "2022-06-26",
+          "shift": "Session 1, Shift 1",
+          "label": "NTA JEE Main 2022 · 26 June · Shift 1",
+          "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf",
+          "provider": "National Testing Agency (NTA)",
+          "source_quality": "official NTA-hosted paper, text and two answer IDs verified; visual page image audit pending",
+          "pdf_readable": true,
+          "answer_key_verified": true,
+          "complete_scan": false,
+          "notes": "NTA 26 June Shift 1 Matrices-related Mathematics items 101063 and 101064 are mapped with answer C. Remaining questions unscanned."
+        },
         {
           "year": 2022,
           "date": "2022-06-28",
@@ -221,7 +235,7 @@
           "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
         }
       ],
-      "official_verified_pdf_note": "Verified original NTA PDF states JEE Main B.E./B.Tech. Paper I · Test date 28 June 2022 · Shift 1. Matching NTA final key at https://nta.ac.in/Download/Notice/Notice_20220706175655.pdf. This confirms ONE shift only, not all 2022 sessions."
+      "official_verified_pdf_note": "Verified original NTA PDF states JEE Main B.E./B.Tech. Paper I · Test date 28 June 2022 · Shift 1. Matching NTA final key at https://nta.ac.in/Download/Notice/Notice_20220706175655.pdf. This confirms ONE shift only, not all 2022 sessions. Also NTA 26 June 2022 Shift 1 original source https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf, items 101063/C and 101064/C match NTA key."
     },
     {
       "year": 2023,
