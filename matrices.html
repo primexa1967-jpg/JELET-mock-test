@@ -1,52 +1,191 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>JELET Matrices — Interactive Learning</title><meta name="description" content="PRIMEXA JELET mathematics matrices up to order 3 interactive learning and MCQ practice."><style>
-*{box-sizing:border-box}body{margin:0;background:#edf7ff;color:#18274e;font:16px/1.65 system-ui,sans-serif}header{background:#154acf;padding:16px 5%;color:#fff;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}header a{color:#fff}main{max-width:1050px;margin:auto;padding:16px}.hero{background:linear-gradient(110deg,#1a49cf,#008f9d);color:white;padding:clamp(22px,5vw,42px);border-radius:20px}.panel{background:#fff;padding:clamp(16px,3vw,28px);margin:17px 0;border-radius:16px;box-shadow:0 5px 17px #13285312;border-left:5px solid #08bfae}.panel:nth-of-type(3n){border-left-color:#e5ab18}h1{line-height:1.1;font-size:clamp(28px,4vw,44px)}h2{line-height:1.2;color:#1253af}p{overflow-wrap:anywhere}.example{padding:14px;background:#eef9f5;border-radius:10px;white-space:pre-wrap}.hint{background:#fff2bd;padding:14px;border-radius:10px}.opt{display:block;width:100%;background:#f0f6ff;color:#122c68;border:1px solid #bdd4ff;border-radius:10px;padding:12px;margin:8px 0;font:inherit;cursor:pointer;text-align:left}.opt:hover{background:#daeaff}.opt:disabled{cursor:default}.opt.correct{background:#c7f4d7;border-color:#189949}.opt.wrong{background:#ffdddd;border-color:#c0392b}button.action{background:#1745c7;color:white;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer}button.action:disabled{opacity:.5}#result{font-weight:700}progress{width:100%;height:15px;accent-color:#0eaf91}.question-provenance{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}.question-source-tag{display:inline-block;border-radius:9px;background:#e9f1ff;color:#173d82;padding:5px 10px;font-size:13px;font-weight:700;overflow-wrap:anywhere}.question-source-tag.repeat{background:#dff7e9;color:#155b36}.question-source-tag.muted{background:#f2f3f5;color:#4e5a69}.question-source-link{font-size:13px;font-weight:700}[hidden]{display:none!important}</style></head><body>
-<header><strong>PRIMEXA JELET · Interactive Mathematics</strong><nav><a href="student.html">Dashboard</a> · <a href="syllabus.html">Syllabus</a> · <a href="doubts.html">Doubts</a></nav></header><main><section class="hero"><p>JELET 2026 · Mathematics · Chapter 1</p><h1>Matrices up to Order 3</h1><p>Concepts → worked examples → interactive MCQs → explanations. Original instructional examples; not claimed as previous-year examination questions.</p><progress id="progress" value="0" max="1"></progress><small id="progressText">Lesson progress</small></section>
-<section id="gate" class="panel">Checking secure student access...</section><section id="lessons" hidden></section><section id="practice" hidden><div class="panel"><h2>Interactive MCQ practice</h2><p>Choose one answer for each practice question. After submitting, see the explanation before proceeding. This is learning practice, not an official timed mock examination.</p><div id="questionRoot"></div><p id="result" role="status" aria-live="polite"></p><button class="action" id="next" hidden>Next question</button> <button class="action" id="restart" hidden>Retry practice</button></div><div class="panel"><p>Need help with a matrix problem?</p><a href="doubts.html">Ask a question in the common doubt-clearing window</a></div></section></main>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PRIMEXA JELET | Guided Matrices Practice & Chapter Test</title>
+<meta name="description" content="Guided Matrices learning, step-by-step navigation, and four-option chapter MCQs with wrong-answer-only corrections.">
+<style>
+:root{--navy:#162c55;--blue:#1749cb;--green:#136c47;--gold:#995d08}
+*{box-sizing:border-box}body{margin:0;background:#f1f7ff;color:var(--navy);font:16px/1.55 system-ui,sans-serif}
+header{background:#1745c7;color:white;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header nav{display:flex;gap:12px;flex-wrap:wrap}header a{color:white}
+header img{height:46px;width:auto;max-width:180px;object-fit:contain;display:block}
+main{max-width:1080px;margin:auto;padding:16px}
+h1{line-height:1.15;font-size:clamp(26px,4.5vw,44px)}h2{line-height:1.25}
+.hero{background:linear-gradient(115deg,#1749cb,#008f9b);color:white;border-radius:18px;padding:clamp(18px,4vw,36px)}
+.panel{background:white;padding:clamp(16px,3vw,26px);border-radius:16px;box-shadow:0 5px 18px #16315a12;margin:16px 0}
+.notice{background:#fff0c3;border-radius:11px;padding:13px}
+.stepbar{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.step{flex:1 1 150px;border:2px solid transparent;border-radius:12px;background:#e8edf5;color:#193765;padding:11px;font:inherit;font-weight:800;cursor:pointer}
+.step.active{background:#dceaff;border-color:var(--blue)}.step.complete{background:#dff7e7;border-color:#52b57b;color:#11643f}
+.step:disabled{opacity:.52;cursor:not-allowed}
+.topicbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;margin:16px 0}
+.topic{border:1px solid #b3c5e3;border-radius:9px;background:#f1f5fb;color:#193765;padding:9px;text-align:left;font:inherit;cursor:pointer;font-size:13px}
+.topic.active{border:2px solid var(--blue);background:#dceaff}.topic.complete{background:#dff7e7;border-color:#58ac78}
+button{font:inherit;cursor:pointer}.primary,.secondary{padding:10px 16px;border:0;border-radius:10px;font-weight:800}
+.primary{background:var(--blue);color:white}.secondary{background:#eaf0fa;color:#193765}
+button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.example{padding:15px;background:#e7f8ef;border-radius:12px;white-space:pre-wrap}
+.choice{display:flex;gap:12px;padding:12px;border:1px solid #bbcbe3;border-radius:11px;margin:9px 0;background:white;cursor:pointer}
+.choice:has(input:checked){background:#e1edff;border:2px solid var(--blue)}.choice:focus-within{outline:2px solid var(--blue)}
+.choice input{accent-color:var(--blue);width:19px;height:19px;flex-shrink:0}
+.question-provenance{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
+.question-source-tag{display:inline-block;border-radius:10px;background:#e9f1ff;color:#173c7f;padding:5px 9px;font-size:12px;font-weight:750}
+.question-source-tag.repeat{background:#ddf6e6;color:#155837}.question-source-tag.muted{background:#f2f3f5;color:#546377}
+.review{padding:14px;margin:12px 0;background:#fff5f3;border-left:5px solid #d24b45;border-radius:10px}
+.answer{background:#dcf6e5;color:#145735;border-radius:8px;padding:9px;font-weight:800}
+.score{font-size:clamp(26px,5vw,40px);font-weight:850;color:#123675}
+.muted{color:#4a5d78}progress{width:100%;height:15px;accent-color:#149b69}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><a href="https://primexalearning.in/" style="padding:4px 9px;border-radius:9px;background:white" aria-label="PRIMEXA homepage"><img alt="Official PRIMEXA logo" src="https://primexalearning.in/logo-primexa.png"></a>
+<nav><a href="student.html">Dashboard</a><a href="learning.html">Chapters</a><a href="syllabus.html">Syllabus</a><a href="doubts.html">Doubts</a></nav></header>
+<main>
+<section class="hero"><p>PRIMEXA Learning Series · JELET Mathematics · Chapter 1</p>
+<h1>Matrices up to Order 3</h1>
+<p>Step-by-step concepts → worked examples → historical-paper intake status → four-option chapter test → score and corrections for incorrect answers only.</p>
+<p><strong>Provenance:</strong> Current chapter questions are PRIMEXA-authored. Genuine JELET and JEE Main questions will be included only after question-level source, answer-key and repetition review.</p>
+<progress id="progress" max="11" value="0" aria-label="Guided learning progress"></progress><p id="progressText">Checking access…</p></section>
+<section class="panel" id="gate" role="status" aria-live="polite">Checking JELET enrolment and lesson content…</section>
+<div id="app" hidden>
+<nav id="stepbar" class="stepbar" aria-label="Learning stages">
+<button type="button" id="tabLearn" class="step active">1 · Guided lesson</button>
+<button type="button" id="tabSources" class="step" disabled>2 · Old paper intake</button>
+<button type="button" id="tabTest" class="step" disabled>3 · Chapter MCQ test</button>
+<button type="button" id="tabResult" class="step" disabled>4 · Evaluation</button>
+</nav>
+<section id="learning" class="panel">
+<p id="topicCount" class="muted"></p><h2 id="topicTitle"></h2>
+<nav id="topics" class="topicbar" aria-label="Chapter topics"></nav>
+<p id="concept"></p><h3>Guided example</h3>
+<p>Try the problem independently, then reveal the worked example. Revealing it does not affect test marks.</p>
+<button type="button" id="showExample" class="secondary">Show worked example</button>
+<p id="example" class="example" hidden></p>
+<div class="buttons"><button type="button" class="secondary" id="prevTopic">Previous</button><button type="button" class="primary" id="nextTopic">Next concept</button></div>
+</section>
+<section id="sourceStatus" class="panel" hidden>
+<h2>Previous-year question intake — Matrices</h2>
+<p class="notice">Exam-year and repetition labels must come from checked original papers. This chapter does not currently have an answer-verified JELET/JEE Main question ready for practice. No source years or repeats will be invented.</p>
+<p>The separate research archive tracks exam, year, paper, question number, subject, chapter, exact/equivalent repeats and similar concepts. Once a historical question is independently verified and approved for student delivery, it can enter the four-option test.</p>
+<p><a href="jee-main-papers.html">View JEE Main 2015–2025 PDFs</a> · <a href="math-papers.html">View JELET historical papers</a></p>
+<div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start 12-question original-practice test</button></div>
+</section>
+<section id="testing" class="panel" hidden>
+<h2>Chapter MCQ Test — four options</h2>
+<p>Choose one answer for each question. Correct answers and explanations are <strong>not displayed until final submission</strong>.</p>
+<p class="notice">Current test: 12 PRIMEXA-authored study questions, <strong>not historical-paper questions</strong>. Previous-year questions remain excluded until their answers are verified.</p>
+<p id="testProgress" class="muted"></p>
+<div id="testQuestion"></div>
+<div class="buttons"><button type="button" class="secondary" id="previousQuestion">Previous question</button><button type="button" class="primary" id="nextQuestion">Next question</button><button type="button" class="primary" id="submitTest" hidden>Submit and evaluate</button></div>
+<p role="status" id="testStatus" aria-live="polite"></p>
+</section>
+<section id="results" class="panel" hidden>
+<h2>Your chapter test result</h2><p id="score" class="score" role="status" aria-live="polite"></p>
+<p id="summary"></p><h3>Corrections — only answers you got wrong</h3>
+<div id="corrections"></div>
+<div class="buttons"><button type="button" class="secondary" id="reviewLesson">Return to guided lesson</button><button type="button" class="primary" id="retry">Retry 12-question test</button></div>
+</section>
+</div>
+</main>
 <script type="module">
-import { questionProvenance } from './question-provenance.mjs';
-const $=id=>document.getElementById(id);const txt=(id,s)=>$(id).textContent=s;let questions=[],idx=0,correct=0,answered=false;
+import {questionProvenance} from './question-provenance.mjs';
+const $=id=>document.getElementById(id);
+let sections=[],questions=[],topicIndex=0,qIndex=0,selected=[],unlocked=0,stage=0,submitted=false;
+const stages=['learning','sourceStatus','testing','results'];
+const tabs=['tabLearn','tabSources','tabTest','tabResult'];
+const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);return e};
+function showStage(n){
+ if(n>unlocked)return;
+ stage=n;
+ stages.forEach((id,i)=>$(id).hidden=i!==n);
+ tabs.forEach((id,i)=>{$(id).className='step'+(i===n?' active':i<n?' complete':'');$(id).disabled=i>unlocked});
+ if(n===0)renderTopic();if(n===2)renderQuestion();
+}
+function unlock(n){unlocked=Math.max(unlocked,n);showStage(n)}
+function renderTopic(){
+ const section=sections[topicIndex];$('topicCount').textContent='Concept '+(topicIndex+1)+' / '+sections.length;
+ $('topicTitle').textContent=section.title;
+ $('concept').textContent=section.body;
+ $('example').textContent='Worked example: '+section.example;
+ $('example').hidden=true;$('showExample').textContent='Show worked example';
+ $('prevTopic').disabled=topicIndex===0;
+ $('nextTopic').textContent=topicIndex===sections.length-1?'Continue to old-paper intake':'Next concept';
+ $('progress').max=sections.length;$('progress').value=topicIndex+1;
+ $('progressText').textContent='Guided concept '+(topicIndex+1)+' of '+sections.length;
+ const root=$('topics');root.replaceChildren();
+ sections.forEach((s,i)=>{const b=make('button',(i+1)+'. '+s.title.replace(/^\d+\.\s*/,''));b.type='button';b.className='topic'+(i===topicIndex?' active':i<topicIndex?' complete':'');b.onclick=()=>{topicIndex=i;renderTopic()};root.append(b)});
+}
 function renderQuestion(){
- answered=false;const q=questions[idx],root=$('questionRoot');root.replaceChildren();txt('result','');
- const h=document.createElement('h3');h.textContent='Question '+(idx+1)+' of '+questions.length+': '+q.q;root.append(h);
+ const q=questions[qIndex],root=$('testQuestion');root.replaceChildren();
+ $('testProgress').textContent='Question '+(qIndex+1)+' of '+questions.length+' · Answered '+selected.filter(Number.isInteger).length+'/'+questions.length;
+ root.append(make('h3','Question '+(qIndex+1)+': '+q.q));
  root.append(questionProvenance(q));
- for(let i=0;i<q.o.length;i++){
-  const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=String.fromCharCode(65+i)+'. '+q.o[i];
-  b.onclick=()=>{
-    if(answered)return;answered=true;
-    if(i===q.a)correct++;
-    for(const btn of root.querySelectorAll('button'))btn.disabled=true;
-    root.querySelectorAll('button')[q.a].classList.add('correct');
-    if(i!==q.a)b.classList.add('wrong');
-    txt('result',(i===q.a?'Correct. ':'Incorrect. ')+q.e);$('next').hidden=false;
-    $('next').textContent=idx===questions.length-1?'View results':'Next question';
-  };root.append(b);
- }
- $('progress').max=questions.length;$('progress').value=idx;txt('progressText',idx+' of '+questions.length+' practice questions completed');
- $('next').hidden=true;
+ q.o.forEach((option,i)=>{
+  const label=make('label');label.className='choice';
+  const input=document.createElement('input');input.type='radio';input.name='questionAnswer';input.value=String(i);input.checked=selected[qIndex]===i;input.disabled=submitted;
+  input.onchange=()=>{selected[qIndex]=i;$('testStatus').textContent='Answer saved for Question '+(qIndex+1);$('testProgress').textContent='Question '+(qIndex+1)+' of '+questions.length+' · Answered '+selected.filter(Number.isInteger).length+'/'+questions.length};
+  label.append(input,make('span',String.fromCharCode(65+i)+'. '+option));root.append(label);
+ });
+ $('previousQuestion').disabled=qIndex===0;
+ $('nextQuestion').hidden=qIndex===questions.length-1;
+ $('submitTest').hidden=qIndex!==questions.length-1;
+ $('testStatus').textContent='';
 }
 function finish(){
- $('questionRoot').replaceChildren();$('next').hidden=true;$('restart').hidden=false;
- txt('result','Completed: '+correct+' correct answers out of '+questions.length+'. Review the explanations and retry as needed.');
- $('progress').value=questions.length;txt('progressText','Practice completed — '+Math.round(correct/questions.length*100)+'% correct');
+ if(submitted)return;
+ const missing=selected.filter(x=>!Number.isInteger(x)).length;
+ if(missing && !confirm('You have '+missing+' unanswered question(s). Submit and count unanswered questions as incorrect?'))return;
+ submitted=true;let correct=0,incorrect=0;
+ const out=$('corrections');out.replaceChildren();
+ questions.forEach((q,i)=>{
+  if(selected[i]===q.a){correct++;return}
+  incorrect++;
+  const article=make('article');article.className='review';
+  article.append(make('h4','Question '+(i+1)+': '+q.q),questionProvenance(q));
+  article.append(make('p',Number.isInteger(selected[i])?'Your answer: '+String.fromCharCode(65+selected[i])+'. '+q.o[selected[i]]:'Your answer: Not answered'));
+  const answer=make('p','Correct answer: '+String.fromCharCode(65+q.a)+'. '+q.o[q.a]);answer.className='answer';article.append(answer);
+  article.append(make('p','Explanation: '+q.e));out.append(article);
+ });
+ $('score').textContent=correct+' / '+questions.length+' correct ('+Math.round(100*correct/questions.length)+'%)';
+ $('summary').textContent=incorrect===0?'All answers correct. No corrections needed.':incorrect+' incorrect or unanswered answer(s) shown below. Correct answers are not listed again.';
+ if(incorrect===0)out.append(make('p','All questions answered correctly.'));
+ unlock(3);
 }
-$('next').onclick=()=>{idx++;if(idx>=questions.length)finish();else renderQuestion()};
-$('restart').onclick=()=>{idx=0;correct=0;$('restart').hidden=true;renderQuestion()};
+$('showExample').onclick=()=>{const isHidden=$('example').hidden;$('example').hidden=!isHidden;$('showExample').textContent=isHidden?'Hide worked example':'Show worked example'};
+$('prevTopic').onclick=()=>{topicIndex=Math.max(0,topicIndex-1);renderTopic()};
+$('nextTopic').onclick=()=>{if(topicIndex<sections.length-1){topicIndex++;renderTopic()}else unlock(1)};
+$('backLearn').onclick=()=>showStage(0);
+$('beginTest').onclick=()=>{qIndex=0;selected=Array(questions.length).fill(null);submitted=false;unlock(2)};
+$('previousQuestion').onclick=()=>{qIndex=Math.max(0,qIndex-1);renderQuestion()};
+$('nextQuestion').onclick=()=>{qIndex=Math.min(questions.length-1,qIndex+1);renderQuestion()};
+$('submitTest').onclick=finish;
+$('retry').onclick=()=>{$('beginTest').click()};
+$('reviewLesson').onclick=()=>showStage(0);
+tabs.forEach((id,i)=>{$(id).onclick=()=>{if(i<=unlocked)showStage(i)}});
 try{
- const r=await fetch('./student-config.json',{cache:'no-store'});if(!r.ok)throw Error('Student configuration unavailable');
- const c=await r.json();const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
- const supabase=createClient(c.supabaseUrl,c.supabaseAnonKey);const {data:{user},error}=await supabase.auth.getUser();
- if(error||!user)throw Error('Please sign in at the student dashboard to access this chapter.');
- const [ar,er]=await Promise.all([supabase.rpc('is_jelet_admin'),supabase.rpc('jelet_enrolled')]);
- if(ar.error||er.error||!(ar.data===true||er.data===true))throw Error('An active JELET enrolment is required for chapter access.');
- const res=await supabase.from('lessons').select('title,content').eq('published',true).eq('title','Matrices up to Order 3 — Interactive Lesson & MCQ').single();
- if(res.error||!res.data)throw Error('Lesson currently unavailable.');
- const data=res.data.content;if(!Array.isArray(data.sections)||!Array.isArray(data.practice))throw Error('Lesson data is incomplete.');
- txt('gate','Signed in securely: '+user.email+'. Learning content is available for this account.');
- const area=$('lessons');area.hidden=false;
- for(const section of data.sections){
-  const a=document.createElement('article');a.className='panel';const h=document.createElement('h2');h.textContent=section.title;
-  const p=document.createElement('p');p.textContent=section.body;const ex=document.createElement('p');ex.className='example';ex.textContent='Worked example: '+section.example;a.append(h,p,ex);area.append(a);
- }
- questions=data.practice;idx=0;correct=0;$('practice').hidden=false;renderQuestion();
-}catch(e){txt('gate',e.message||'Unable to load this lesson. Please return to the student dashboard.');}
-</script></body></html>
+ const response=await fetch('./student-config.json',{cache:'no-store'});
+ if(!response.ok)throw Error('JELET configuration unavailable');
+ const config=await response.json();
+ if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.supabaseUrl)||!/^sb_publishable_/.test(config.supabaseAnonKey))throw Error('Invalid JELET public configuration');
+ const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
+ const client=createClient(config.supabaseUrl,config.supabaseAnonKey);
+ const {data:{user},error:authError}=await client.auth.getUser();
+ if(authError||!user)throw Error('Sign in through the student dashboard before opening this lesson.');
+ const [a,e]=await Promise.all([client.rpc('is_jelet_admin'),client.rpc('jelet_enrolled')]);
+ if(a.error||e.error||!(a.data===true||e.data===true))throw Error('An active JELET enrolment is required.');
+ const {data,error}=await client.from('lessons').select('title,content').eq('published',true).eq('title','Matrices up to Order 3 — Interactive Lesson & MCQ').single();
+ if(error||!data)throw Error('Chapter content unavailable');
+ sections=data.content?.sections;questions=data.content?.practice;
+ if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length!==12)throw Error('Chapter content is incomplete.');
+ // No historical question is accepted unless separately authenticated and approved.
+ // Existing 12 PRIMEXA-authored items cannot be relabeled with guessed exam/year.
+ if(!questions.every(q=>typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&q.o.every(x=>typeof x==='string')&&
+   Number.isInteger(q.a)&&q.a>=0&&q.a<4&&typeof q.e==='string'))throw Error('Four-option MCQ integrity check failed.');
+ $('gate').textContent='Student access verified: '+user.email+'. Guided lesson and practice are available.';
+ $('app').hidden=false;renderTopic();
+}catch(error){$('gate').textContent=error.message||'JELET chapter unavailable.'}
+</script>
+</body></html>
