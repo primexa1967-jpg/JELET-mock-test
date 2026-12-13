@@ -107,7 +107,7 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 <section id="testing" class="panel" hidden>
 <h2>Chapter MCQ Test — four options</h2>
 <p>Choose one answer for each question. Correct answers and explanations are <strong>not displayed until final submission</strong>.</p>
-<p class="notice">The separate MCQ test contains up to 50 four-option questions: 12 PRIMEXA foundation questions, independently checked JELET/JEE Main questions and additional original entrance-level practice questions. Every historical item identifies exam, year, paper and original question ID. No unverified repetition years are shown.</p>
+<p class="notice">This is a chapter practice test with a maximum of 50 single-correct four-option questions, aligned to the JELET-2026 Matrices syllabus. Reviewed JELET/JEE Main items display their exam and year; remaining questions are PRIMEXA original. Determinants, matrix rank and linear-system consistency are taught and tested separately.</p>
 <p id="testProgress" class="muted"></p>
 <div id="testQuestion"></div>
 <div class="buttons"><button type="button" class="secondary" id="previousQuestion">Previous question</button><button type="button" class="primary" id="nextQuestion">Next question</button><button type="button" class="primary" id="submitTest" hidden>Submit and evaluate</button></div>
@@ -115,7 +115,7 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 </section>
 <section id="results" class="panel" hidden>
 <h2>Your chapter test result</h2><p id="score" class="score" role="status" aria-live="polite"></p>
-<p id="summary"></p><h3>Corrections — only answers you got wrong</h3>
+<p id="summary"></p><p id="categoryScore" class="muted"></p><h3>Corrections — only answers you got wrong</h3>
 <div id="corrections"></div>
 <div class="buttons"><button type="button" class="secondary" id="reviewLesson">Return to guided lesson</button><button type="button" class="primary" id="retry">Retry chapter test</button></div>
 </section>
@@ -199,6 +199,10 @@ function finish(){
   article.append(make('p','Explanation: '+q.e));out.append(article);
  });
  $('score').textContent=correct+' / '+questions.length+' correct ('+Math.round(100*correct/questions.length)+'%)';
+ const blank=selected.filter(x=>!Number.isInteger(x)).length;
+ const wrong=questions.length-correct-blank;
+ const adjusted=correct-0.25*wrong;
+ $('categoryScore').textContent='JELET Category-1-style practice marks: '+adjusted.toFixed(2)+' / '+questions.length+' (correct +1, wrong −0.25, unanswered 0). This is chapter practice, not an official JELET score or full-paper mock.';
  $('summary').textContent=incorrect===0?'All answers correct. No corrections needed.':incorrect+' incorrect or unanswered answer(s) shown below. Correct answers are not listed again.';
  if(incorrect===0)out.append(make('p','All questions answered correctly.'));
  unlock(3);
