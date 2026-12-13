@@ -20,7 +20,7 @@ try{
   const article=document.createElement('article');article.className='panel';
   const heading=document.createElement('h2');heading.textContent=sub.name;article.append(heading);
   const chapters=(b.data||[]).filter(x=>x.subject_id===sub.id);
-  if(chapters.length){const ol=document.createElement('ol');for(const ch of chapters){const li=document.createElement('li');li.textContent=ch.title;ol.append(li)}article.append(ol)}
+  if(chapters.length){const ol=document.createElement('ol');for(const ch of chapters){const li=document.createElement('li');if(sub.name==='Mathematics'&&ch.title.toLowerCase().includes('matrices')){const link=document.createElement('a');link.href='matrices.html';link.textContent=ch.title+' — Open interactive lesson';li.append(link)}else{li.textContent=ch.title}ol.append(li)}article.append(ol)}
   else {const p=document.createElement('p');p.textContent='Detailed chapter navigation is being verified against the 2026 official syllabus. Refer to Appendix 5 meanwhile.';article.append(p)}
   const link=document.createElement('a');link.href=official;link.textContent='Read official full syllabus (PDF)';link.target='_blank';link.rel='noopener noreferrer';article.append(link);root.append(article);
  }
