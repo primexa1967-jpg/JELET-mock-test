@@ -1,13 +1,12 @@
 {
   "updated": "2026-12-13",
   "subject": "Physics",
-  "description": "Original official JELET Engineering papers and supplementary WBJEE Physics and IIT-JEE/JEE Advanced complete PDFs",
+  "description": "Original official JELET Engineering papers and supplementary WBJEE Physics and IIT-JEE/JEE Advanced complete PDFs Only question papers dated 2015 or later are included.",
   "limitations": [
-    "JELET 2015 or earlier is not present on the inspected official question-paper archive.",
     "2016 and 2020 Engineering JELET papers are not listed on the inspected archive.",
     "JEE papers contain other subjects in addition to Physics; no Physics-only JEE conversion has been made.",
-    "WBJEE 2015 is Physics and Chemistry combined, while 2014 is Physics only.",
-    "JEE Main PDFs have not yet been independently verified and are not in this list."
+    "JEE Main PDFs have not yet been independently verified and are not in this list.",
+    "Strict 2015-onward cutoff: no 2014 or earlier papers are included."
   ],
   "papers": [
     {
@@ -83,150 +82,6 @@
       "subject": "Physics"
     },
     {
-      "exam": "IIT-JEE",
-      "year": 2007,
-      "title": "IIT-JEE 2007 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2007_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2007,
-      "title": "IIT-JEE 2007 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2007_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2008,
-      "title": "IIT-JEE 2008 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2008_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2008,
-      "title": "IIT-JEE 2008 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2008_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2009,
-      "title": "IIT-JEE 2009 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2009_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2009,
-      "title": "IIT-JEE 2009 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2009_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2010,
-      "title": "IIT-JEE 2010 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2010_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2010,
-      "title": "IIT-JEE 2010 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2010_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2011,
-      "title": "IIT-JEE 2011 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2011_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2011,
-      "title": "IIT-JEE 2011 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2011_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2012,
-      "title": "IIT-JEE 2012 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2012_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "IIT-JEE",
-      "year": 2012,
-      "title": "IIT-JEE 2012 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2012_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "JEE Advanced",
-      "year": 2013,
-      "title": "JEE Advanced 2013 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2013_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "JEE Advanced",
-      "year": 2013,
-      "title": "JEE Advanced 2013 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2013_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "JEE Advanced",
-      "year": 2014,
-      "title": "JEE Advanced 2014 — Paper 1",
-      "url": "https://jeeadv.ac.in/past_qps/2014_1.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
-      "exam": "JEE Advanced",
-      "year": 2014,
-      "title": "JEE Advanced 2014 — Paper 2",
-      "url": "https://jeeadv.ac.in/past_qps/2014_2.pdf",
-      "pdfType": "Official complete JEE paper — Physics section included; supplementary advanced practice.",
-      "official": true,
-      "subject": "Physics"
-    },
-    {
       "exam": "JEE Advanced",
       "year": 2015,
       "title": "JEE Advanced 2015 — Paper 1",
@@ -252,15 +107,7 @@
       "pdfType": "Official combined paper — Physics and Chemistry sections; supplementary Physics practice.",
       "official": true,
       "subject": "Physics"
-    },
-    {
-      "exam": "WBJEE",
-      "year": 2014,
-      "title": "WBJEE 2014 Physics",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111559-1.pdf",
-      "pdfType": "Official Physics-only paper; supplementary practice.",
-      "official": true,
-      "subject": "Physics"
     }
-  ]
+  ],
+  "range": "2015 onward only"
 }
