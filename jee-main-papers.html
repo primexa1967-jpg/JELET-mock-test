@@ -26,7 +26,7 @@ ul{padding-left:23px}li{margin:5px 0}.grid{display:grid;grid-template-columns:1f
 <div class="panel"><h2 id="selectedTitle">JEE Main</h2><p id="yearSummary"></p>
 <a id="archiveLink" class="action" target="_blank" rel="noopener noreferrer">Open year-wise question PDFs</a>
 <a href="https://jeemain.nta.nic.in/" class="action" target="_blank" rel="noopener noreferrer" style="background:#edf4ff;color:#163a78">Official NTA portal</a>
-<p id="reviewStatus" role="status" aria-live="polite"></p>
+<p id="reviewStatus" role="status" aria-live="polite"></p><div id="availablePdfs" aria-label="Available external PDF copies"></div>
 <p><strong>Question classification planned:</strong> Mathematics / Physics / Chemistry → JELET chapter → question number → paper date and shift → repeated years.</p>
 </div>
 <div class="panel"><h2>PDF review rules</h2><ul>
@@ -38,7 +38,7 @@ ul{padding-left:23px}li{margin:5px 0}.grid{display:grid;grid-template-columns:1f
 </ul></div>
 </section>
 <section class="panel"><h2>Document viewer</h2>
-<p>The embedded PDF viewer activates only when an individually checked direct PDF URL is added to the reviewed catalog. Otherwise use the year archive above to open the available documents. Some external sites block embedding.</p>
+<p>Where a linked third-party copy has a readable PDF, select it to open the document below. These are research copies, not authenticated NTA/CBSE originals. Paper completeness and answers require separate verification. External sites may block embedding; use the direct-open link if so.</p>
 <div class="viewer" id="viewer"><p>No verified direct PDF selected yet. Use “Open year-wise question PDFs” to browse the source archive.</p></div>
 <p id="fallback" hidden><a id="openDirect" target="_blank" rel="noopener noreferrer">Open PDF directly in a new tab</a></p>
 </section>
@@ -47,22 +47,36 @@ ul{padding-left:23px}li{margin:5px 0}.grid{display:grid;grid-template-columns:1f
 </main><script type="module">
 const $=id=>document.getElementById(id);let entries=[],selected=null;
 function text(id,value){$(id).textContent=String(value)}
+function showPdf(doc){
+ const root=$('viewer');root.replaceChildren();$('fallback').hidden=true;
+ const url=doc?.url;
+ if(!url||!/^https:\/\/[a-z0-9.-]+\/[^\s]+\.pdf(?:[?#].*)?$/i.test(url)){
+  root.classList.add('viewer');
+  const p=document.createElement('p');p.textContent='No checked direct PDF link is registered. Open the year archive above.';root.append(p);return;
+ }
+ const frame=document.createElement('iframe');frame.title=doc.label+' — third-party hosted paper PDF';frame.src=url;frame.referrerPolicy='no-referrer';
+ root.classList.remove('viewer');root.append(frame);$('openDirect').href=url;$('fallback').hidden=false;
+}
 function render(year){
  selected=entries.find(x=>x.year===year);if(!selected)return;
  for(const b of $('yearPicker').querySelectorAll('button'))b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year));
  text('selectedTitle','JEE Main '+year+' — B.E./B.Tech Paper 1');
- text('yearSummary','Year '+year+'. Paper dates, sessions and shift-level PDFs are listed by the linked archive. Official key verification is pending.');
- text('reviewStatus','Audit status: '+selected.status+' · Verified direct PDFs: '+selected.official_question_pdf_urls.length+' · Questions chapter-tagged: '+selected.question_count_tagged);
+ text('yearSummary','Year '+year+'. Find additional exam sessions, dates and shifts using the linked year-wise archive.');
+ text('reviewStatus','Question-audit status: '+selected.status+' · Fully verified official question PDFs: '+selected.official_question_pdf_urls.length+' · Questions chapter-tagged: '+selected.question_count_tagged);
  $('archiveLink').href=selected.archive;
- const root=$('viewer');root.replaceChildren();$('fallback').hidden=true;
- const url=selected.official_question_pdf_urls.find(x=>typeof x==='string'&&/^https:\/\/[a-z0-9.-]+\/.*\.pdf(?:[?#].*)?$/i.test(x));
- if(url){
-   const frame=document.createElement('iframe');frame.title='Original JEE Main '+year+' question paper PDF';frame.src=url;frame.referrerPolicy='no-referrer';root.classList.remove('viewer');root.append(frame);
-   $('openDirect').href=url;$('fallback').hidden=false;
- }else{
-   root.classList.add('viewer');
-   const p=document.createElement('p');p.textContent='No independently verified direct question PDF is registered for '+year+' yet. Open the external year-wise PDF archive above.';root.append(p);
+ const list=$('availablePdfs');list.replaceChildren();
+ const copies=Array.isArray(selected.available_pdf_copies)?selected.available_pdf_copies.filter(x=>x.pdf_readable===true):[];
+ if(!copies.length){
+  const note=document.createElement('p');note.textContent='No directly readable PDF copy registered for this year yet. Use the year archive above.';list.append(note);
+  showPdf(null);return;
  }
+ const intro=document.createElement('p');intro.textContent=copies.length+' third-party-hosted paper PDF copy/copies identified. Source pages and answer keys have NOT been fully audited.';list.append(intro);
+ copies.forEach((copy,i)=>{
+  const b=document.createElement('button');b.type='button';b.textContent='View PDF: '+copy.date+' · '+copy.shift;
+  b.style.margin='5px';b.onclick=()=>showPdf(copy);list.append(b);
+  const note=document.createElement('p');note.textContent=copy.provider+' · '+copy.source_quality+' · Answer key NOT verified';list.append(note);
+ });
+ showPdf(copies[0]);
 }
 try{
  const response=await fetch('./jee-main-pdf-catalog.json',{cache:'no-store'});if(!response.ok)throw Error('Catalogue unavailable');
