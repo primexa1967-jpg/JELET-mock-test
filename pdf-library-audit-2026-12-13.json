@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-13",
+  "audit_type": "Catalog structure and official archive cross-reference. Not a successful end-to-end download test.",
+  "subjects": [
+    {
+      "subject": "Mathematics",
+      "records": 37,
+      "min_year": 2015,
+      "max_year": 2025,
+      "year_out_of_range": 0,
+      "duplicates": 0,
+      "invalid_url": 0,
+      "client_auth_check": true,
+      "client_admin_check": true,
+      "correct_catalog_reference": true
+    },
+    {
+      "subject": "Physics",
+      "records": 37,
+      "min_year": 2015,
+      "max_year": 2025,
+      "year_out_of_range": 0,
+      "duplicates": 0,
+      "invalid_url": 0,
+      "client_auth_check": true,
+      "client_admin_check": true,
+      "correct_catalog_reference": true
+    },
+    {
+      "subject": "Chemistry",
+      "records": 37,
+      "min_year": 2015,
+      "max_year": 2025,
+      "year_out_of_range": 0,
+      "duplicates": 0,
+      "invalid_url": 0,
+      "client_auth_check": true,
+      "client_admin_check": true,
+      "correct_catalog_reference": true
+    },
+    {
+      "subject": "Electrical & Electronics Fundamentals",
+      "records": 8,
+      "min_year": 2017,
+      "max_year": 2025,
+      "year_out_of_range": 0,
+      "duplicates": 0,
+      "invalid_url": 0,
+      "client_auth_check": true,
+      "client_admin_check": true,
+      "correct_catalog_reference": true
+    }
+  ],
+  "total_entries": 119,
+  "unique_pdf_destinations": 44,
+  "observations": [
+    "Official WBJEEB JELET and WBJEE archives checked for exam titles and linked-year references.",
+    "Official JEE Advanced archive provides 2015–2025 Paper 1 and Paper 2 listings.",
+    "Some PDF URLs could be opened in the web tool; others returned access errors despite being linked from official archives.",
+    "DigitalOcean hosted pages were not accessible to the web checker; browser login and download completion remain unverified.",
+    "JELET 2026 deliberately omitted in all four subject catalogues.",
+    "PDFs are external source links; binary PDF files were not copied into Supabase or GitHub."
+  ]
+}
