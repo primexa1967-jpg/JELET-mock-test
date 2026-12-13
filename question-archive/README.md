@@ -153,6 +153,22 @@ The original Matrices chapter data is not historical-paper data. Until a JELET o
 - Four-option assessment remains unchanged: students can modify their selection before evaluation, then see *only* incorrect/unanswered items' correct answers at the end. Current 12 practice MCQs are original material; confirmed JELET/JEE Main repetition labels will be applied only when verified historical questions become available.
 - **Verification completed:** source/module JS parse, 11 storyboard sections, control wiring, source-label guard and evaluation logic structural checks. **Not yet done:** live authenticated browser acceptance test or deployment to production.
 
+## Matrices entrance-level implementation checkpoint — 13 December 2026
+
+The existing authorized JELET lesson in the **new educational Supabase project** has been upgraded; the GitHub `matrices.html` and `matrices-animation.mjs` were updated in the **review branch only**:
+
+- **11 guided teaching sections**, including rank, orthogonal determinant tests, nilpotent matrix powers, dimensional compatibility, inverse, transpose, eigenvalues and Cayley–Hamilton.
+- **37 animated educational frames**, with new entrance-level scenes covering matrix rank, `Aᵏ=I+kN` where `N²=0`, and orthogonal determinant logic.
+- **15 four-option single-correct MCQs** in the lesson: 12 pre-existing PRIMEXA-authored formative items + **3 historical JELET 2024 Paper I, Set A Matrices questions** (Q1 orthogonal matrices, Q2 rank, Q3 matrix powers).
+- Original JELET 2024 paper URL in WBJEEB's historical library: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120234.pdf`.
+- Original WBJEEB 1-August-2024 **final answer key**, page 2, Set A: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/08/2024080190.pdf` — Q1 A, Q2 C, Q3 A. Independently checked mathematical solutions.
+- Source review status: question/options transcribed and checked against an indexed paper copy, official answer key verified, and `ready_for_practice` for these three in the private archive. The original official 2024 PDF URL is grounded by the WBJEEB source listing, **but the web screenshot/rendering service could not open that original PDF**, so a direct official-page-image comparison remains an outstanding final audit item.
+- **All original JELET 2024 category-II multi-correct questions stay outside this single-correct, four-option chapter test** until a dedicated multi-correct practice mode is built.
+- Existing original MCQ answers and all three sourced official-answer indexes are validated for four choices; student-facing source labels show `JELET · 2024 · Paper I · Set A · Q#` for only the historical items.
+- **No repeated/similar-question years are asserted**: no exact/equivalent cross-exam repetition has yet been confirmed. The UI must display `Repetition: not yet verified`, not `No repetitions`.
+- Test navigation/score: student can change answers during test; after final submission show the correct answer **only for wrong/unanswered items** plus explanation. Correctly answered items have no answer disclosure in the final review.
+- Source parse and database consistency checks passed. **Authenticated end-to-end browser test, deployment, comprehensive JELET+JEE Main 2015–2025 Matrices source coverage, cross-year repetition audit, and full official 2024 PDF-page image cross-check are not yet complete.** Do not call the entire historical chapter bank complete.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
