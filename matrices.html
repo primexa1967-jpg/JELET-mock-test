@@ -33,7 +33,7 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 .question-provenance{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:8px 0 14px}
 .question-source-tag{display:inline-block;border-radius:10px;background:#e9f1ff;color:#173c7f;padding:5px 9px;font-size:12px;font-weight:750}
 .question-source-tag.repeat{background:#ddf6e6;color:#155837}.question-source-tag.muted{background:#f2f3f5;color:#546377}
-.review{padding:14px;margin:12px 0;background:#fff5f3;border-left:5px solid #d24b45;border-radius:10px}
+.review{padding:14px;margin:12px 0;background:#fff5f3;border-left:5px solid #d24b45;border-radius:10px}.historical-preview{background:#f3f8ff;border-left-color:#1749cb}.historical-preview ol{padding-left:24px}
 .answer{background:#dcf6e5;color:#145735;border-radius:8px;padding:9px;font-weight:800}
 .score{font-size:clamp(26px,5vw,40px);font-weight:850;color:#123675}
 .muted{color:#4a5d78}progress{width:100%;height:15px;accent-color:#149b69}
@@ -99,15 +99,15 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 </section>
 <section id="sourceStatus" class="panel" hidden>
 <h2>Previous-year question intake — Matrices</h2>
-<p class="notice">Four historical questions are now included: JELET 2024 Paper I Set A Matrices Q1–Q3 and JEE Main 2022 Paper 1 (28 June Shift 1, Mathematics Q4, NTA item 174). All four have their original source and answer-key references. Repetition years remain unverified. Other archived paper questions are still pending.</p>
-<p>The separate research archive tracks exam, year, paper, question number, subject, chapter, exact/equivalent repeats and similar concepts. Once a historical question is independently verified and approved for student delivery, it can enter the four-option test.</p>
+<p class="notice">JELET and JEE Main Matrices questions are included after source and answer-key checks. Original exam, year, shift and paper ID are shown. Confirmed similar concepts are identified separately from exact repeats. This archive is not yet complete for 2015–2025.</p>
+<p>Below are the previous-year questions currently checked for this chapter, organised by year. Study the question and four options; answers stay hidden until the end of the MCQ test.</p><div id="historicalQuestionPreview" aria-label="Historical question preview"></div>
 <p><a href="jee-main-papers.html">View JEE Main 2015–2025 PDFs</a> · <a href="math-papers.html">View JELET historical papers</a></p>
-<div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start 16-question chapter test</button></div>
+<div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start chapter MCQ test</button></div>
 </section>
 <section id="testing" class="panel" hidden>
 <h2>Chapter MCQ Test — four options</h2>
 <p>Choose one answer for each question. Correct answers and explanations are <strong>not displayed until final submission</strong>.</p>
-<p class="notice">This chapter test combines 12 PRIMEXA-authored foundation questions (Q1–Q12), 3 JELET 2024 historical questions (Q13–Q15) and 1 JEE Main 2022 NTA-keyed question (Q16). Each historical question is identified by exam/year/paper. Repetition status remains unverified.</p>
+<p class="notice">The test combines 12 PRIMEXA original foundation questions and independently checked old JELET/JEE Main questions. Every historical item identifies exam, year, paper and original question ID. No unverified repetition years are shown.</p>
 <p id="testProgress" class="muted"></p>
 <div id="testQuestion"></div>
 <div class="buttons"><button type="button" class="secondary" id="previousQuestion">Previous question</button><button type="button" class="primary" id="nextQuestion">Next question</button><button type="button" class="primary" id="submitTest" hidden>Submit and evaluate</button></div>
@@ -151,6 +151,23 @@ function renderTopic(){
  $('progressText').textContent='Guided concept '+(topicIndex+1)+' of '+sections.length;
  const root=$('topics');root.replaceChildren();
  sections.forEach((s,i)=>{const b=make('button',(i+1)+'. '+s.title.replace(/^\d+\.\s*/,''));b.type='button';b.className='topic'+(i===topicIndex?' active':i<topicIndex?' complete':'');b.onclick=()=>{topicIndex=i;renderTopic()};root.append(b)});
+}
+function renderHistoricalPreviews(){
+ const root=$('historicalQuestionPreview');root.replaceChildren();
+ const historical=questions.map((q,i)=>({q,i})).filter(x=>x.q.provenance?.verified===true);
+ const heading=make('p',historical.length+' reviewed historical questions currently available for this chapter. Additional years and shifts remain under audit.');
+ heading.className='muted';root.append(heading);
+ historical.sort((a,b)=>a.q.provenance.year-b.q.provenance.year||a.i-b.i);
+ for(const {q,i} of historical){
+  const article=make('article');article.className='review historical-preview';
+  article.append(make('h3','Question '+(i+1)),questionProvenance(q),make('p',q.q));
+  const options=document.createElement('ol');options.type='A';
+  q.o.forEach(value=>options.append(make('li',value)));
+  article.append(options);
+  if(q.provenance.adapted===true)article.append(make('p','Wording adapted for the interactive format; original examination and question ID retained.'));
+  const note=make('p','Attempt this in the chapter test. The correct answer is displayed only for wrong or unanswered responses after submission.');note.className='muted';article.append(note);
+  root.append(article);
+ }
 }
 function renderQuestion(){
  const q=questions[qIndex],root=$('testQuestion');root.replaceChildren();
@@ -213,14 +230,16 @@ try{
  const {data,error}=await client.from('lessons').select('title,content').eq('published',true).eq('title','Matrices up to Order 3 — Interactive Lesson & MCQ').single();
  if(error||!data)throw Error('Chapter content unavailable');
  sections=data.content?.sections;questions=data.content?.practice;
- if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length!==16)throw Error('Chapter content is incomplete.');
- // The first 12 questions are PRIMEXA originals; historical items Q13–Q15 are JELET 2024 and Q16 is NTA JEE Main 2022.
+ if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length<16)throw Error('Chapter content is incomplete.');
+ // First 12 questions remain original teaching material; subsequent questions are vetted old JELET/JEE Main questions.
  // Never attach a historical exam or repeat-year label to the original practice questions.
  if(!questions.every(q=>typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&q.o.every(x=>typeof x==='string')&&
    Number.isInteger(q.a)&&q.a>=0&&q.a<4&&typeof q.e==='string'))throw Error('Four-option MCQ integrity check failed.');
  if(!questions.slice(0,12).every(q=>!q.provenance || q.provenance.verified!==true))throw Error('Original practice cannot claim a past-paper source.');
  if(!questions.slice(12,15).every(q=>q.provenance?.verified===true&&q.provenance.exam==='JELET'&&q.provenance.year===2024&&q.provenance.sourceUrl?.startsWith('https://cdnbbsr.s3waas.gov.in/')))throw Error('JELET source metadata missing.');
  if(!questions.slice(15).every(q=>q.provenance?.verified===true&&q.provenance.exam==='JEE Main'&&q.provenance.year===2022&&q.provenance.sourceUrl?.startsWith('https://nta.ac.in/Download/ExamPaper/')))throw Error('JEE Main NTA source metadata missing.');
+ if(questions.slice(12).some(q=>!['JELET','JEE Main'].includes(q.provenance?.exam)||!Number.isInteger(q.provenance?.year)||q.provenance.year<2015||q.provenance.year>2025))throw Error('Historical source/year not verified.');
+ renderHistoricalPreviews();
  $('gate').textContent='Student access verified: '+user.email+'. Guided lesson and practice are available.';
  animation=mountMatricesAnimation({container:$('matrixAnimation'),topicIndex:0});
  $('app').hidden=false;renderTopic();
