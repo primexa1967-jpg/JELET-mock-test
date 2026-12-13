@@ -4,7 +4,7 @@
   "exam": "JEE Main",
   "paper": "Paper 1 (B.E./B.Tech)",
   "range": "2015–2025",
-  "notice": "Every year from 2015 to 2025 now has at least one third-party-hosted candidate PDF for preview. These are NOT independently authenticated CBSE/NTA originals. Every available exam date/shift, original question page and official answer key require verification.",
+  "notice": "Year coverage includes third-party paper copies for all years. ONE directly identifiable NTA-hosted original has now been registered for 2022 June 28 Shift 1; all other available PDF copies require further official cross-checking. Year completeness and full question-level scans remain pending.",
   "official": "https://jeemain.nta.nic.in/",
   "years": [
     {
@@ -186,12 +186,27 @@
       "year": 2022,
       "archive": "https://admission.aglasem.com/jee-main-2022-question-paper/",
       "archive_type": "third_party_year_paper_index",
-      "official_question_pdf_urls": [],
-      "pdf_url_verified": false,
+      "official_question_pdf_urls": [
+        "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf"
+      ],
+      "pdf_url_verified": true,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
       "available_pdf_copies": [
+        {
+          "year": 2022,
+          "date": "2022-06-28",
+          "shift": "Session 1, Shift 1 (Morning)",
+          "label": "NTA JEE Main 2022 Paper I · 28 June, Shift 1",
+          "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf",
+          "provider": "National Testing Agency (NTA)",
+          "source_quality": "official NTA-hosted paper; text/key verified, screenshot unavailable",
+          "pdf_readable": true,
+          "answer_key_verified": true,
+          "complete_scan": false,
+          "notes": "NTA Paper I and matching 28 June 2022 Shift 1 NTA key checked for Matrix Q4 item code 174 = A. All other questions require scan and key review."
+        },
         {
           "year": 2022,
           "date": "2022-06-24",
@@ -205,7 +220,8 @@
           "complete_scan": false,
           "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
         }
-      ]
+      ],
+      "official_verified_pdf_note": "Verified original NTA PDF states JEE Main B.E./B.Tech. Paper I · Test date 28 June 2022 · Shift 1. Matching NTA final key at https://nta.ac.in/Download/Notice/Notice_20220706175655.pdf. This confirms ONE shift only, not all 2022 sessions."
     },
     {
       "year": 2023,
