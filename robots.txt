@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seahorse-app-ehrcs.ondigitalocean.app/sitemap.xml
