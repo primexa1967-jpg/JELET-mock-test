@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "publisherId": null,
+  "mode": "auto-ads",
+  "note": "Activate only after publisher ID is confirmed, policy/privacy/consent review completed, and ad placement enabled by owner. ads.txt is not created with invented publisher IDs."
+}
