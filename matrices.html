@@ -38,6 +38,32 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 .score{font-size:clamp(26px,5vw,40px);font-weight:850;color:#123675}
 .muted{color:#4a5d78}progress{width:100%;height:15px;accent-color:#149b69}
 [hidden]{display:none!important}
+/* Guided animated matrix panels: accessible, light-background and focus-directed. */
+.matrix-visual{border:2px solid #b9d5fb;background:linear-gradient(150deg,#f4faff,#eaf7ff);padding:15px;border-radius:15px;min-height:270px}
+.matrix-frame-heading{margin:0 0 14px;color:#173d82;font-size:1.05rem}
+.matrix-lane{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:24px;min-height:130px}
+.matrix-item{margin:0;max-width:100%}.matrix-caption{text-align:center;font-weight:750;margin-bottom:8px;color:#284475}
+.matrix-grid{--cols:2;display:grid;grid-template-columns:repeat(var(--cols),minmax(34px,58px));position:relative;gap:5px;padding:0 11px;max-width:100%;width:max-content;margin:auto}
+.matrix-grid:before,.matrix-grid:after{content:'';position:absolute;top:1px;bottom:1px;width:8px;border:3px solid #1b417a}
+.matrix-grid:before{left:0;border-right:0;border-radius:9px 0 0 9px}
+.matrix-grid:after{right:0;border-left:0;border-radius:0 9px 9px 0}
+.matrix-cell{display:grid;place-items:center;min-width:34px;min-height:43px;padding:4px;border-radius:8px;background:white;border:1px solid #ccddf0;font-size:clamp(13px,2.4vw,20px);font-weight:750;font-variant-numeric:tabular-nums;animation:matrix-cell-enter .42s ease-out both;word-break:break-word}
+.matrix-cell.is-focus{background:#bed8ff;color:#0d367d;border-color:#165ac2;box-shadow:0 0 0 2px #d6e6ff;animation:matrix-focus-enter .6s ease-out both}
+.matrix-cell.tone-amber{background:#ffe2a9;color:#774106;border-color:#e2a533;box-shadow:0 0 0 2px #fff2d4}
+.matrix-cell.tone-green{background:#bceecb;color:#115e37;border-color:#39a05c;box-shadow:0 0 0 2px #e2f8e8}
+.matrix-description{font-weight:600;margin:16px 0 5px;color:#244365}
+.matrix-frame-counter{font-size:13px;margin:0;color:#4c627f}
+.matrix-controls{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 22px}
+.matrix-control-button{font:inherit;padding:9px 12px;background:#ebf1ff;border:1px solid #a5bce1;color:#143e88;border-radius:9px;font-weight:750}
+.matrix-control-button:focus-visible{outline:3px solid #165ac2;outline-offset:2px}
+.matrix-control-button:disabled{opacity:.4}
+.animation-key{display:flex;gap:12px;flex-wrap:wrap;margin:7px 0 12px;color:#355675;font-size:13px}
+.animation-key span{display:flex;align-items:center;gap:6px}.animation-dot{display:inline-block;width:13px;height:13px;border-radius:4px}
+@keyframes matrix-cell-enter{from{opacity:.45;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes matrix-focus-enter{from{opacity:.55;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.matrix-cell,.matrix-cell.is-focus{animation:none!important}}
+@media(max-width:560px){.matrix-lane{gap:15px}.matrix-grid{grid-template-columns:repeat(var(--cols),minmax(29px,45px))}.matrix-cell{min-width:29px;min-height:37px;font-size:13px}.matrix-visual{padding:11px}}
+
 </style>
 </head>
 <body>
@@ -60,7 +86,12 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 <section id="learning" class="panel">
 <p id="topicCount" class="muted"></p><h2 id="topicTitle"></h2>
 <nav id="topics" class="topicbar" aria-label="Chapter topics"></nav>
-<p id="concept"></p><h3>Guided example</h3>
+<p id="concept"></p>
+<h3>Animated concept demonstration</h3>
+<p class="muted">Follow the highlighted cells. Use Previous / Next animation for controlled steps, or Play for automatic guidance.</p>
+<div class="animation-key" aria-label="Animation colour legend"><span><i class="animation-dot" style="background:#bed8ff"></i>Selected entries</span><span><i class="animation-dot" style="background:#ffe2a9"></i>Working values</span><span><i class="animation-dot" style="background:#bceecb"></i>Result</span></div>
+<div id="matrixAnimation" role="region" aria-label="Animated matrix demonstration"></div>
+<h3>Guided worked example</h3>
 <p>Try the problem independently, then reveal the worked example. Revealing it does not affect test marks.</p>
 <button type="button" id="showExample" class="secondary">Show worked example</button>
 <p id="example" class="example" hidden></p>
@@ -92,8 +123,10 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 </main>
 <script type="module">
 import {questionProvenance} from './question-provenance.mjs';
+import {mountMatricesAnimation} from './matrices-animation.mjs';
 const $=id=>document.getElementById(id);
 let sections=[],questions=[],topicIndex=0,qIndex=0,selected=[],unlocked=0,stage=0,submitted=false;
+let animation=null;
 const stages=['learning','sourceStatus','testing','results'];
 const tabs=['tabLearn','tabSources','tabTest','tabResult'];
 const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);return e};
@@ -102,11 +135,12 @@ function showStage(n){
  stage=n;
  stages.forEach((id,i)=>$(id).hidden=i!==n);
  tabs.forEach((id,i)=>{$(id).className='step'+(i===n?' active':i<n?' complete':'');$(id).disabled=i>unlocked});
+ if(n!==0 && animation)animation.stop();
  if(n===0)renderTopic();if(n===2)renderQuestion();
 }
 function unlock(n){unlocked=Math.max(unlocked,n);showStage(n)}
 function renderTopic(){
- const section=sections[topicIndex];$('topicCount').textContent='Concept '+(topicIndex+1)+' / '+sections.length;
+ const section=sections[topicIndex];if(animation)animation.setTopic(topicIndex);$('topicCount').textContent='Concept '+(topicIndex+1)+' / '+sections.length;
  $('topicTitle').textContent=section.title;
  $('concept').textContent=section.body;
  $('example').textContent='Worked example: '+section.example;
@@ -185,6 +219,7 @@ try{
  if(!questions.every(q=>typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&q.o.every(x=>typeof x==='string')&&
    Number.isInteger(q.a)&&q.a>=0&&q.a<4&&typeof q.e==='string'))throw Error('Four-option MCQ integrity check failed.');
  $('gate').textContent='Student access verified: '+user.email+'. Guided lesson and practice are available.';
+ animation=mountMatricesAnimation({container:$('matrixAnimation'),topicIndex:0});
  $('app').hidden=false;renderTopic();
 }catch(error){$('gate').textContent=error.message||'JELET chapter unavailable.'}
 </script>
