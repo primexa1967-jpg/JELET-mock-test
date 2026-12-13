@@ -169,6 +169,18 @@ The existing authorized JELET lesson in the **new educational Supabase project**
 - Test navigation/score: student can change answers during test; after final submission show the correct answer **only for wrong/unanswered items** plus explanation. Correctly answered items have no answer disclosure in the final review.
 - Source parse and database consistency checks passed. **Authenticated end-to-end browser test, deployment, comprehensive JELET+JEE Main 2015–2025 Matrices source coverage, cross-year repetition audit, and full official 2024 PDF-page image cross-check are not yet complete.** Do not call the entire historical chapter bank complete.
 
+## Additional network-sourced Matrices verification — 13 December 2026
+
+The source pool has been expanded using official websites plus independently readable historical copies, answer-key archives and topic indexes. Scope remains JELET and JEE Main only; JEE Advanced/WBJEE stay excluded from student questions.
+
+**New fully keyed old-paper item:** JEE Main 2022, 28 June Shift 1, Mathematics Q4, **NTA ItemCode 174**. The original NTA paper is `https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf`; NTA Session 1 provisional final key `https://nta.ac.in/Download/Notice/Notice_20220706175655.pdf`, under 28 June Shift 1, lists `174 → A`. The question involves determinants, `adj(A^3)`, and `det(A)=2`; its four-option correct result is `512 × 10⁶`. Verified independently by the matrix determinant/adjugate identities. The NTA paper is also linked from the 2022 PDF viewer.
+
+**First confirmed similar-concept historical connection:** JELET 2023 Paper I Q3 (parameter-dependent matrix rank equals one) and JELET 2024 Paper I Q2 (rank of a concrete matrix). Their shared *matrix-rank concept* is confirmed by both papers; they are **not** exact/equivalent repeats. Private `repetition_groups` record uses `same_concept`, years **2023 and 2024**, and both original question IDs. Student Matrices question 14 displays this distinction. The 2023 question is still unverified for full transcription/answer, so not in the test.
+
+**Student lesson and assessment current checkpoint:** 11 animated teaching sections, 37 animations, **16 four-option MCQs** (12 PRIMEXA-authored formative + JELET 2024 Q1–Q3 + JEE Main 2022 Q4), four securely indexed keyed historical questions in the lesson database. Exact-repeat count remains **0 confirmed**. Only wrong/unanswered answers are revealed at the end.
+
+**Limits:** This is not a complete 2015–2025 exam scan. Other official JELET PDFs (including 2017/2018 scanned files) were found and opened but had zero readable text; their image screenshot service failed, so do not claim their questions classified. Individual NTA shift-wise paper scans, the full chapter's repeats, original paper-page images and authenticated end-to-end browser QA remain unfinished. Continue one verified question/page at a time.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
