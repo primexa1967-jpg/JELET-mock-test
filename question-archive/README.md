@@ -1,5 +1,21 @@
 # PRIMEXA JELET — historical question archive
 
+## ACTIVE COURSE QUESTION SCOPE — OWNER DECISION (13 December 2026)
+
+**Only JELET and JEE Main previous-year questions may be selected for NEW JELET chapter MCQs, interactive practice and revision.** JEE Advanced is **set aside, not deleted**. WBJEE is likewise not part of the active two-exam selection; preserve both exams' originals in the historical source archive and existing PDF reference library.
+
+Database enforcement (private Supabase schema `jelet_question_archive`):
+- `active_exam_scope` — JELET: practice+mock candidates; JEE Main: practice candidates only; JEE Advanced/WBJEE: excluded from both.
+- `active_question_candidates` — subject/chapter question-location index restricted to those two approved exams.
+- `active_practice_ready_questions` — approved-source questions only, requiring complete question/answer verification.
+- `active_mock_ready_questions` — **JELET originals only**, pending answer and pattern validation. JEE Main questions do NOT silently become official JELET mock questions.
+- `active_chapter_coverage` — all 42 chapter containers with only JELET and JEE Main active counts.
+
+When building any practice or mock API, derive the pool from the restricted views or enforce the same `active_exam_scope` constraint server-side. **Never query unfiltered `question_items` for student delivery.** Keep original exam/year beside each question, with verified exact/equivalent/similar-concept years; exact repeated questions appear once per chapter. Similar-concept questions remain separate.
+
+As of the scope change: 5 provisional JEE Main question locations in active intake, 2 JEE Advanced locations held separately, 0 JELET question locations indexed, 0 questions approved for practice or mock. Not live/deployed.
+
+
 ## Ground truth and current state (13 December 2026)
 
 - The 4 existing subject catalogs contain 119 subject-level links pointing to **44 unique original PDF destinations**, not 119 different papers.
