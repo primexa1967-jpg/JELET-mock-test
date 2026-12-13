@@ -4,7 +4,7 @@
   "exam": "JEE Main",
   "paper": "Paper 1 (B.E./B.Tech)",
   "range": "2015–2025",
-  "notice": "Year archive listings are not necessarily direct PDFs or fully verified answer keys. Do not mark year scan complete until each available paper, date, shift and official answer is audited.",
+  "notice": "Some 2015, 2016 and 2025 PDF copies are viewable from third-party providers. Their contents have not undergone complete page/answer-key verification. Year archive indexes and PDF copies are never represented as official authenticated NTA/CBSE releases.",
   "official": "https://jeemain.nta.nic.in/",
   "years": [
     {
@@ -15,7 +15,22 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2015,
+          "date": "2015-04-04",
+          "shift": "Offline, Paper 1, Shift 1",
+          "label": "JEE Main 2015 · 4 April · Offline Paper 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2015-Apr-4-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party hosted reproduction",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Paper heading and questions visible in PDF content. Full visual page-by-page audit pending."
+        }
+      ]
     },
     {
       "year": 2016,
@@ -25,7 +40,22 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2016,
+          "date": "2016-04-03",
+          "shift": "Offline, Set G",
+          "label": "JEE Main 2016 · 3 April · Paper 1 · Set G",
+          "url": "https://exams-assets.embibe.com/exams/wp-content/uploads/2016/04/JEE-Main-2016-Question-Paper-G1.pdf",
+          "provider": "Embibe",
+          "source_quality": "third-party hosted scan",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Paper 1 set G with Physics/Chemistry/Math headings identified; 24 printed pages according to booklet; per-page scan pending."
+        }
+      ]
     },
     {
       "year": 2017,
@@ -35,7 +65,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2018,
@@ -45,7 +76,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2019,
@@ -55,7 +87,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2020,
@@ -65,7 +98,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2021,
@@ -75,7 +109,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2022,
@@ -85,7 +120,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2023,
@@ -95,7 +131,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2024,
@@ -105,7 +142,8 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": []
     },
     {
       "year": 2025,
@@ -115,7 +153,23 @@
       "pdf_url_verified": false,
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
-      "status": "PDF intake pending"
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2025,
+          "date": "2025-01-22",
+          "shift": "Session 1, Shift 1",
+          "label": "JEE Main 2025 · 22 January · Session 1 · Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2025/1791972054_JEE-Main-2025-Paper-1-B.E.-B.Tech-22-January-2025-Shift-1-Question-Paper.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party formatted question-paper reproduction",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Text states 75 questions and Jan 22 Shift 1; this is not independently established as an NTA original."
+        }
+      ]
     }
-  ]
+  ],
+  "updated": "2026-12-13"
 }
