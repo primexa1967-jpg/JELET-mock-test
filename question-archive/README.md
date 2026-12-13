@@ -25,6 +25,17 @@
 11. Advance review state only after two checks: a source/question mapping review and a separate answer-key verification.
 12. Mark `ready_for_practice` only after source, chapter, question type, original/independently-authored material, options, correct answers and supporting evidence have passed review.
 
+## Repeated questions: retain every year and exam
+
+Do not discard repeated questions during transcription. The archive now has:
+- `jelet_question_archive.repetition_groups`: tracks the comparison kind (`exact`, `equivalent`, `same_concept`) and review status (`candidate`, `confirmed`, `rejected`).
+- `jelet_question_archive.repetition_members`: one record for each original question occurrence, retaining the original paper link, year, section and question number in `question_items`.
+- `jelet_question_archive.repetition_year_report`: private report containing all exam years in ascending order, source occurrences, exam names, question numbers, PDF page numbers and original URLs.
+
+**Mandatory process:** compare each newly reviewed question with previously indexed questions across all JELET, WBJEE, JEE Advanced and future verified JEE Main source papers. Inspect notation, values, diagram, options and required result. Do not classify merely from topic similarity: identical phrasing/values/choices → `exact`; mathematically equivalent question with superficial changes → `equivalent`; same underlying concept with materially different problems → `same_concept`. A similarity detection suggestion remains `candidate` until a human checks both originals; only then mark `confirmed`. Preserve every source occurrence and note every repetition year including multiple papers within the same year.
+
+For each chapter, show **Years repeated**, **Exam(s)**, **Times asked**, **Original question locations**, and **repeat type**. Never conflate repeated appearances with different questions or count the same PDF listed in multiple subject catalogs more than once. For question-bank assembly, optionally avoid repeating identical questions within one practice session, while retaining full occurrence history and its year list. Never assert any year repetition until the original question pages are independently compared.
+
 ## Separate content purposes
 
 - **Chapter MCQ:** only verified questions relevant to one chapter, with explanations and source citation.
