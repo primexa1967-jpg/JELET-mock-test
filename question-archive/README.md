@@ -10,6 +10,16 @@
 - Do not silently count the same JELET full paper four times because it is linked from Mathematics, Physics, Chemistry and Electrical & Electronics catalogs.
 - 2026 JELET previous-paper entries intentionally remain excluded until owner authorizes changing that rule.
 
+## Mandatory JEE Main source intake — now a release blocker
+
+JEE Main **Paper 1 (B.E./B.Tech)** is a required source for Mathematics, Physics and Chemistry practice alongside JELET, WBJEE and JEE Advanced.
+
+`question-archive/jee-main-required-2015-2025.json` lists all **11 years from 2015 to 2025** and the official NTA archive/notice references. The new private database table `jelet_question_archive.required_exam_coverage` tracks each year's verified paper count and scan progress. A notice about candidate response sheets is **not a question-paper PDF**; it must not be inserted into `source_papers` or counted as scanned. JEE Main 2015–2018 predate the NTA era; validate the original CBSE-era archives and any historical mirror before tagging as authoritative.
+
+Audit every available official Paper 1 exam date/shift and match the final official answer key by question ID. Include both MCQs and numerical-response questions; preserve their real format. Every question must carry exam/year/session/shift/question ID, subject and JELET chapter mapping, source-page reference, key status, and duplicate-repetition relationships. Out-of-syllabus problems are retained in the research archive but excluded from JELET student practice.
+
+**Current status:** JEE Main year-coverage records created; **zero official question-paper PDFs individually verified and zero questions extracted**. Do not create an empty MCQ, synthesize "previous-year" questions, or claim the JEE Main backlog complete. This requirement precedes all student-bank and mock releases.
+
 ## Required scan procedure for each one of the 44 PDFs
 
 1. Open the official PDF, record URL, edition, question-paper version, page count, accessibility and SHA-256 checksum of downloaded bytes.
