@@ -116,6 +116,14 @@ WBJEEB original document: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b9
 - **Exact source year labels** must read `JELET · 2023` for all these 100 records; do not attach repetition years without cross-paper comparison.
 - The current active exam scope remains **JELET and JEE Main only**. Earlier JEE Advanced and WBJEE references remain archived but excluded from active student practice.
 
+### Student question-card display implemented (13 December 2026)
+
+- Reusable frontend helper: `question-provenance.mjs`. It displays original JELET/JEE Main exam + original year beside every question, optional source link and **confirmed** exact/equivalent/similar-concept relations with the corresponding years and exam names. Each list is deduplicated and sorted.
+- Integrated into `matrices.html` after the question heading, before answer options.
+- Current Matrices lesson has PRIMEXA original instructional questions, **not verified JELET/JEE Main past-paper questions**. Those cards therefore say `PRIMEXA original practice · No verified exam/year` and `Repetition: not evaluated`. This prevents false historical labels.
+- Later reviewed historical-question delivery must supply `q.provenance = {verified:true, exam, year, paper, question, sourceUrl, relationships:[{kind,status:'confirmed',years,exams}]}` **from the authorized server**, never from unreviewed draft content. This is UI presentation, not access control.
+- The feature is on GitHub's review branch; **not yet deployed or browser-tested**. No source questions have been published yet.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
