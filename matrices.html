@@ -100,14 +100,14 @@ button:disabled{opacity:.5;cursor:not-allowed}.buttons{display:flex;gap:9px;flex
 <section id="sourceStatus" class="panel" hidden>
 <h2>Previous-year question intake — Matrices</h2>
 <p class="notice">JELET and JEE Main Matrices questions are included after source and answer-key checks. Original exam, year, shift and paper ID are shown. Confirmed similar concepts are identified separately from exact repeats. This archive is not yet complete for 2015–2025.</p>
-<p>Below are the previous-year questions currently checked for this chapter, organised by year. Study the question and four options; answers stay hidden until the end of the MCQ test.</p><div id="historicalQuestionPreview" aria-label="Historical question preview"></div>
+<p>Below are the previous-year questions currently checked for this chapter, organised by year. Study the original problem statement and source year without multiple-choice options. Four choices appear only in the separate MCQ test; answers are revealed at the end only for wrong or unanswered submissions.</p><div id="historicalQuestionPreview" aria-label="Historical question preview"></div>
 <p><a href="jee-main-papers.html">View JEE Main 2015–2025 PDFs</a> · <a href="math-papers.html">View JELET historical papers</a></p>
 <div class="buttons"><button type="button" class="secondary" id="backLearn">Back to lesson</button><button type="button" class="primary" id="beginTest">Start chapter MCQ test</button></div>
 </section>
 <section id="testing" class="panel" hidden>
 <h2>Chapter MCQ Test — four options</h2>
 <p>Choose one answer for each question. Correct answers and explanations are <strong>not displayed until final submission</strong>.</p>
-<p class="notice">The test combines 12 PRIMEXA original foundation questions and independently checked old JELET/JEE Main questions. Every historical item identifies exam, year, paper and original question ID. No unverified repetition years are shown.</p>
+<p class="notice">The separate MCQ test contains up to 50 four-option questions: 12 PRIMEXA foundation questions, independently checked JELET/JEE Main questions and additional original entrance-level practice questions. Every historical item identifies exam, year, paper and original question ID. No unverified repetition years are shown.</p>
 <p id="testProgress" class="muted"></p>
 <div id="testQuestion"></div>
 <div class="buttons"><button type="button" class="secondary" id="previousQuestion">Previous question</button><button type="button" class="primary" id="nextQuestion">Next question</button><button type="button" class="primary" id="submitTest" hidden>Submit and evaluate</button></div>
@@ -155,15 +155,13 @@ function renderTopic(){
 function renderHistoricalPreviews(){
  const root=$('historicalQuestionPreview');root.replaceChildren();
  const historical=questions.map((q,i)=>({q,i})).filter(x=>x.q.provenance?.verified===true);
- const heading=make('p',historical.length+' reviewed historical questions currently available for this chapter. Additional years and shifts remain under audit.');
+ const heading=make('p',historical.length+' reviewed historical problems currently available. This guided review contains NO four-option choices. Additional years and shifts remain under audit.');
  heading.className='muted';root.append(heading);
  historical.sort((a,b)=>a.q.provenance.year-b.q.provenance.year||a.i-b.i);
  for(const {q,i} of historical){
   const article=make('article');article.className='review historical-preview';
   article.append(make('h3','Question '+(i+1)),questionProvenance(q),make('p',q.q));
-  const options=document.createElement('ol');options.type='A';
-  q.o.forEach(value=>options.append(make('li',value)));
-  article.append(options);
+  // Guided lesson deliberately shows the historical problem and source ONLY, never MCQ options.
   if(q.provenance.adapted===true)article.append(make('p','Wording adapted for the interactive format; original examination and question ID retained.'));
   const note=make('p','Attempt this in the chapter test. The correct answer is displayed only for wrong or unanswered responses after submission.');note.className='muted';article.append(note);
   root.append(article);
@@ -230,7 +228,7 @@ try{
  const {data,error}=await client.from('lessons').select('title,content').eq('published',true).eq('title','Matrices up to Order 3 — Interactive Lesson & MCQ').single();
  if(error||!data)throw Error('Chapter content unavailable');
  sections=data.content?.sections;questions=data.content?.practice;
- if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length<16)throw Error('Chapter content is incomplete.');
+ if(!Array.isArray(sections)||!sections.length||!Array.isArray(questions)||questions.length<16||questions.length>50)throw Error('Chapter content is incomplete.');
  // First 12 questions remain original teaching material; subsequent questions are vetted old JELET/JEE Main questions.
  // Never attach a historical exam or repeat-year label to the original practice questions.
  if(!questions.every(q=>typeof q.q==='string'&&Array.isArray(q.o)&&q.o.length===4&&q.o.every(x=>typeof x==='string')&&
