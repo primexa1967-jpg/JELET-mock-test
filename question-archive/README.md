@@ -124,6 +124,12 @@ WBJEEB original document: `https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b9
 - Later reviewed historical-question delivery must supply `q.provenance = {verified:true, exam, year, paper, question, sourceUrl, relationships:[{kind,status:'confirmed',years,exams}]}` **from the authorized server**, never from unreviewed draft content. This is UI presentation, not access control.
 - The feature is on GitHub's review branch; **not yet deployed or browser-tested**. No source questions have been published yet.
 
+## Guided Matrices interactive and 4-choice chapter test (13 December 2026)
+
+`matrices.html` review branch has been upgraded with color-coded stage tabs, 11 concept panels, expandable worked examples, Previous/Next concept navigation, and a **12-question / 4-option** chapter test using the existing PRIMEXA-authored question data. Test choices can be changed before submission; no correct answer is exposed by the test interface before submission. The final score displays **only wrong/unanswered questions' correct options** and explanations, never repeating the correct options of correctly answered questions. Retry restarts the full set.
+
+The original Matrices chapter data is not historical-paper data. Until a JELET or JEE Main original problem has a verified source, question, four responses and official answer key, do not relabel PRIMEXA original questions as past-exam questions. The private `active_practice_ready_questions` pool currently has **0 approved historical questions**. The student UI already supports the exam/year/repetition metadata for the future approved pool, but production historical test delivery needs a server-side authenticated implementation and browser testing. Do not claim historical paper questions are included in the current MCQ set.
+
 ## Next steps
 
 Complete the source/page scan and verify official answer keys. Design student question delivery through a validated, access-controlled server route and review test mode before publishing any bank or starting real JELET mock exams.
