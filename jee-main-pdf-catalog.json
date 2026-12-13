@@ -4,7 +4,7 @@
   "exam": "JEE Main",
   "paper": "Paper 1 (B.E./B.Tech)",
   "range": "2015–2025",
-  "notice": "Some 2015, 2016 and 2025 PDF copies are viewable from third-party providers. Their contents have not undergone complete page/answer-key verification. Year archive indexes and PDF copies are never represented as official authenticated NTA/CBSE releases.",
+  "notice": "Every year from 2015 to 2025 now has at least one third-party-hosted candidate PDF for preview. These are NOT independently authenticated CBSE/NTA originals. Every available exam date/shift, original question page and official answer key require verification.",
   "official": "https://jeemain.nta.nic.in/",
   "years": [
     {
@@ -66,7 +66,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2017,
+          "date": "2017-04-02",
+          "shift": "Offline, Paper 1, Shift 1",
+          "label": "JEE Main 2017 · 2017-04-02 · Offline, Paper 1, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2017-Apr-2-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2018,
@@ -77,7 +91,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2018,
+          "date": "2018-04-15",
+          "shift": "Online, Shift 1",
+          "label": "JEE Main 2018 · 2018-04-15 · Online, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2018-Apr-15-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2019,
@@ -88,7 +116,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2019,
+          "date": "2019-01-09",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2019 · 2019-01-09 · January session, Shift 1",
+          "url": "https://d13loartjoc1yn.cloudfront.net/upload/library/1741326333JEE%20Main%202019%20January%209%20Question%20Paper%20Shift%201.pdf",
+          "provider": "Third-party PDF archive",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2020,
@@ -99,7 +141,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2020,
+          "date": "2020-01-07",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2020 · 2020-01-07 · January session, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2020-Jan-07-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2021,
@@ -110,7 +166,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2021,
+          "date": "2021-02-24",
+          "shift": "February session, Shift 1",
+          "label": "JEE Main 2021 · 2021-02-24 · February session, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2021-Feb-24-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2022,
@@ -121,7 +191,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2022,
+          "date": "2022-06-24",
+          "shift": "June session, Shift 1",
+          "label": "JEE Main 2022 · 2022-06-24 · June session, Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2022/1793162477_jee-main-2022-paper-1-b-e-b-tech-jun-24-shift-1-question-paper-with-solutions-pdf-solutions.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party reformatted paper with solutions, not official",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2023,
@@ -132,7 +216,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2023,
+          "date": "2023-01-24",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2023 · 2023-01-24 · January session, Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2023/1791972254_JEE-Main-2023-Paper-1-B.E.-B.Tech-24-January-2023-Shift-1-Question-Paper.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party reformatted paper, not official",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2024,
@@ -143,7 +241,21 @@
       "individual_shifts_scanned": 0,
       "question_count_tagged": 0,
       "status": "PDF intake pending",
-      "available_pdf_copies": []
+      "available_pdf_copies": [
+        {
+          "year": 2024,
+          "date": "2024-01-27",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2024 · 2024-01-27 · January session, Shift 1",
+          "url": "https://d13loartjoc1yn.cloudfront.net/article/1733986725_JEE%20Main%202024%20Jan%2027%20Shift%201%20Question%20Paper.pdf",
+          "provider": "Third-party PDF archive",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
     },
     {
       "year": 2025,
