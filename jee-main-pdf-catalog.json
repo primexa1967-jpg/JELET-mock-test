@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "last_reviewed": "2026-12-13",
+  "exam": "JEE Main",
+  "paper": "Paper 1 (B.E./B.Tech)",
+  "range": "2015–2025",
+  "notice": "Year archive listings are not necessarily direct PDFs or fully verified answer keys. Do not mark year scan complete until each available paper, date, shift and official answer is audited.",
+  "official": "https://jeemain.nta.nic.in/",
+  "years": [
+    {
+      "year": 2015,
+      "archive": "https://admission.aglasem.com/jee-main-2015-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2016,
+      "archive": "https://admission.aglasem.com/jee-main-2016-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2017,
+      "archive": "https://admission.aglasem.com/jee-main-2017-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2018,
+      "archive": "https://admission.aglasem.com/jee-main-2018-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2019,
+      "archive": "https://admission.aglasem.com/jee-main-2019-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2020,
+      "archive": "https://admission.aglasem.com/jee-main-2020-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2021,
+      "archive": "https://admission.aglasem.com/jee-main-2021-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2022,
+      "archive": "https://admission.aglasem.com/jee-main-2022-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2023,
+      "archive": "https://admission.aglasem.com/jee-main-2023-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2024,
+      "archive": "https://admission.aglasem.com/jee-main-2024-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    },
+    {
+      "year": 2025,
+      "archive": "https://admission.aglasem.com/jee-main-2025-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending"
+    }
+  ]
+}
