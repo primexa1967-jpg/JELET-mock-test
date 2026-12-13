@@ -46,6 +46,18 @@ Do not discard repeated questions during transcription. The archive now has:
 
 For each chapter, show **Years repeated**, **Exam(s)**, **Times asked**, **Original question locations**, and **repeat type**. Never conflate repeated appearances with different questions or count the same PDF listed in multiple subject catalogs more than once. For question-bank assembly, optionally avoid repeating identical questions within one practice session, while retaining full occurrence history and its year list. Never assert any year repetition until the original question pages are independently compared.
 
+## Chapter-wise grouping: one repeated question, all years
+
+The **42 chapter registry** is the single source of truth for the JELET classification. Chapter progress is available privately through `jelet_question_archive.chapter_coverage`; individual source occurrences through `jelet_question_archive.chapter_question_locations`.
+
+**Owner requirement:** For any question confirmed to repeat exactly or as the same mathematical problem, **show that question only once within a chapter**, followed by all verified occurrence years, exam names, paper and question IDs. For example: `Repeated in: 2015, 2017, 2021` (illustration only, not a verified observation). Preserve all source appearances for audit, but suppress redundant copies from chapter-practice selection.
+
+The database view `jelet_question_archive.chapter_unique_question_register` performs this canonical grouping **only for human-confirmed exact/equivalent repetitions**. It exposes `all_verified_appearance_years`, `matching_source_occurrences` and `source_appearances`; distinct years are listed once even if a problem occurs in multiple sessions of the same year. Similar-topic/same-concept questions remain separate. Unconfirmed matches remain separate, never falsely labelled repeated.
+
+Each indexed question has exactly one primary JELET chapter through `question_items.chapter_id`; a constraint prevents mismatching chapter and subject. For an interdisciplinary problem, keep the primary chapter assignment in the existing table and document other relevant chapters in an explicit secondary-tag review rather than duplicating the question row.
+
+**Status now:** 42 chapter containers; only 7 provisional question locations mapped to 5 chapters (Mathematics 4, Physics 3), **zero verified questions ready for practice and zero confirmed duplicates**. Do not treat the year list of *different* chapter questions as a repetition list: repetitions require a confirmed question-level match.
+
 ## Separate content purposes
 
 - **Chapter MCQ:** only verified questions relevant to one chapter, with explanations and source citation.
