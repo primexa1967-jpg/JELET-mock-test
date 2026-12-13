@@ -46,10 +46,10 @@ const guide=[
  {lead:'Check the dimensions first.',matrices:[matrix('A · 2 × 3',[[1,2,3],[4,5,6]])],detail:'A has 2 rows and 3 columns.'},
  {lead:'Check the partner matrix.',matrices:[matrix('B · 3 × 4',[[1,0,0,2],[0,1,0,1],[0,0,1,3]],[[0,0],[1,1],[2,2]],'amber')],detail:'B has 3 rows and 4 columns. Inner dimensions both equal 3.'},
  {lead:'Conclude AB shape.',matrices:[matrix('AB · 2 × 4 (shape)',[['•','•','•','•'],['•','•','•','•']],[], 'green')],detail:'AB exists with size 2 × 4. BA is not defined because 4 ≠ 2.'},
- {lead:'JELET 2024 · Rank: compare independent rows.',matrices:[matrix('A',[[1,0,3],[4,-1,5],[2,0,6]],[[0,0],[2,0],[0,2],[2,2]],'amber')],detail:'Row 3 = 2 × row 1. Row 2 is independent because its middle entry is −1. Therefore rank(A)=2.'},
- {lead:'JELET 2024 · Power: A = I + N.',matrices:[matrix('N = A − I',[[2,-4],[1,-2]],[[0,0],[0,1],[1,0],[1,1]],'amber')],detail:'For A=[[3,−4],[1,−1]], N²=0. The binomial theorem gives Aᵏ=I+kN.'},
- {lead:'JELET 2024 · Power: conclude Aᵏ.',matrices:[matrix('Aᵏ', [['1+2k','−4k'],['k','1−2k']],[[0,0],[0,1],[1,0],[1,1]],'green')],detail:'JELET 2024 Q3, official answer A. Substitute a positive integer k to verify.'},
- {lead:'JELET 2024 · Orthogonal determinant check.',matrices:[matrix('AᵀA=I', [['1','0'],['0','1']],[[0,0],[1,1]],'green')],detail:'For a real orthogonal matrix det(A)=±1. Opposite determinant signs for A and B make A+B singular: JELET 2024 Q1, official answer A.'}]}
+ {lead:'Exam-method example · Find matrix rank.',matrices:[matrix('Practice matrix',[[1,0,2],[3,-1,4],[2,0,4]],[[0,0],[2,0],[0,2],[2,2]],'amber')],detail:'This is an original worked example. Row 3=2×row 1, and row 2 is independent, so the rank is 2.'},
+ {lead:'Exam-method example · Identify a nilpotent part.',matrices:[matrix('N = A − I',[[0,2],[0,0]],[[0,1]],'amber')],detail:'For the original example A=[[1,2],[0,1]], N²=0. Use the binomial expansion for (I+N)ᵏ.'},
+ {lead:'Exam-method example · General matrix power.',matrices:[matrix('Aᵏ', [['1','2k'],['0','1']],[[0,0],[0,1],[1,1]],'green')],detail:'With N²=0, (I+N)ᵏ=I+kN, giving the displayed original example.'},
+ {lead:'Exam-method example · Orthogonal matrices.',matrices:[matrix('AᵀA = I', [['1','0'],['0','1']],[[0,0],[1,1]],'green')],detail:'A real orthogonal matrix has determinant +1 or −1. Test the determinant and invertibility conditions in a separate MCQ.'}}]}
 ];
 const el=(tag,className,text)=>{const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=String(text);return node};
 export function mountMatricesAnimation({container,topicIndex=0,onFrameChange}={}){
