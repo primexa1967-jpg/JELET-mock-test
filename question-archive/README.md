@@ -58,6 +58,21 @@ Each indexed question has exactly one primary JELET chapter through `question_it
 
 **Status now:** 42 chapter containers; only 7 provisional question locations mapped to 5 chapters (Mathematics 4, Physics 3), **zero verified questions ready for practice and zero confirmed duplicates**. Do not treat the year list of *different* chapter questions as a repetition list: repetitions require a confirmed question-level match.
 
+## Mandatory beside-question provenance label (every question, every mode)
+
+Every question card in chapter MCQ, interactive practice, revision, and mock-test review **must show a compact source label immediately beside or below the question**, not hidden on a separate page. Include:
+- **Exam and question year** (for example, `JEE Main · 2017`), original paper/session/shift and question number. Use `Year not verified` rather than guessing.
+- **Exact repeat:** when independently confirmed, display `Exact repeat: 2017, 2020, 2024` using actual verified occurrence years only, sorted and deduplicated; show each exact/equivalent repeated problem just once in its chapter.
+- **Equivalent variation:** display `Equivalent variation: [verified years]` with exam names and linked original question IDs; distinguish this from an exact repeat.
+- **Similar concept:** display `Similar concept: [verified years]`, but keep these as separate questions because their values, wording or required solution differ.
+- **No confirmed relation:** display `Repetition: not yet verified` (or `No verified repetition found in scanned papers` only once the relevant comparison scope is genuinely complete). Never present provisional matches as confirmed.
+- **Evidence:** link source PDF/page/question, and make the source/answer verification state visible. In mock-test exam mode, place detailed relationship labels in the post-submit review if showing them during the timed test would reveal answers.
+
+Beside-question label template:
+`[Exam · Year · Paper/Shift · Q#] | [Exact repeat: years OR Equivalent: years OR Similar concept: years OR Unverified] | [Source checked / key pending]`.
+
+**Always show the original year even when there are zero repeats.** For multiple relation types, show each verified category separately. Do not present years from unrelated questions in the same chapter as repetitions.
+
 ## Separate content purposes
 
 - **Chapter MCQ:** only verified questions relevant to one chapter, with explanations and source citation.
