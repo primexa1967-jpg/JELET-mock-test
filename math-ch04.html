@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>PRIMEXA JELET | Mathematics Chapter 4</title><style>body{margin:0;background:#f0f6fb;color:#172e50;font:16px/1.5 system-ui}header{padding:14px 4%;background:#183b85;color:white}header a{color:white}main{padding:12px 2%}#gate{background:white;padding:14px;border-radius:10px}iframe{width:100%;height:calc(100vh - 120px);min-height:620px;border:0;background:white}iframe[hidden]{display:none}</style></head><body><header><strong>PRIMEXA JELET · Mathematics CH04</strong> · <a href="student.html">Student dashboard</a></header><main><p id="gate" role="status" aria-live="polite">Checking authorized access…</p><iframe id="lesson" title="Coordinate Geometry interactive lesson" sandbox="allow-scripts allow-popups" hidden referrerpolicy="no-referrer"></iframe></main><script type="module">
+const gate=document.getElementById('gate'),frame=document.getElementById('lesson');
+function closeLesson(message){frame.hidden=true;frame.removeAttribute('srcdoc');gate.textContent=message}
+try{
+const res=await fetch('./student-config.json',{cache:'no-store'});if(!res.ok)throw Error('Student configuration unavailable');
+const cfg=await res.json();if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(cfg.supabaseUrl)||!/^sb_publishable_/.test(cfg.supabaseAnonKey))throw Error('Invalid configuration');
+const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');const client=createClient(cfg.supabaseUrl,cfg.supabaseAnonKey);
+client.auth.onAuthStateChange(event=>{if(event==='SIGNED_OUT')closeLesson('Signed out. Sign in through the student dashboard again.')});
+const {data:{user},error}=await client.auth.getUser();if(error||!user)throw Error('Sign in through the student dashboard first.');
+const [a,e]=await Promise.all([client.rpc('is_jelet_admin'),client.rpc('jelet_enrolled')]);if(a.error||e.error||!(a.data===true||e.data===true))throw Error('An active JELET enrolment is required.');
+const {data,error:lessonError}=await client.from('lessons').select('id,content,published').eq('id',10).eq('chapter_id',4).single();if(lessonError||!data||(!data.published&&a.data!==true))throw Error('This chapter is not yet available to students.');
+const html=data.content?.html;if(data.content?.format!=='sandboxed_html_v1'||typeof html!=='string'||!html.startsWith('<!doctype html>'))throw Error('Invalid lesson content.');
+gate.textContent=data.published?'Chapter access verified. Practice assessment; not a secure final examination.':'Owner preview · unpublished chapter · final answer-key and browser audit pending.';
+frame.srcdoc=html;frame.hidden=false;
+}catch(err){closeLesson(err.message||'Chapter unavailable.')}
+</script></body></html>
