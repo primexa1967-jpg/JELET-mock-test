@@ -1,0 +1,42 @@
+{
+  "year": 2026,
+  "scope": "Paper I engineering and technology",
+  "officialSource": "https://wbjeeb.nic.in/jelet/",
+  "durationMinutes": 120,
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "category1": 30,
+      "category2": 10
+    },
+    {
+      "name": "Physics",
+      "category1": 25,
+      "category2": 5
+    },
+    {
+      "name": "Chemistry",
+      "category1": 15,
+      "category2": 5
+    },
+    {
+      "name": "Electrical and Electronics Fundamentals",
+      "category1": 10,
+      "category2": 0
+    }
+  ],
+  "marking": {
+    "category1": {
+      "correct": 1,
+      "incorrect": -0.25,
+      "blank": 0
+    },
+    "category2": {
+      "maximum": 2,
+      "incorrectSelection": 0,
+      "partialCredit": "2 × correctly selected options / total correct options, only if no incorrect option selected"
+    }
+  },
+  "releaseStatus": "development",
+  "futureUpdates": "Verify new official bulletin before changing year or rules"
+}
