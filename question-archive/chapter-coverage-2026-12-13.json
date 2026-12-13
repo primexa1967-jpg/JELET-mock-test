@@ -1,0 +1,673 @@
+{
+  "as_of": "2026-12-13",
+  "type": "private editorial coverage snapshot; not a student MCQ bank",
+  "source": "Supabase jelet_question_archive.chapter_coverage",
+  "policy": "One confirmed exact/equivalent repeated question per chapter with every verified year shown once. Different questions occurring in the same year do NOT constitute repetition.",
+  "total_chapters": 42,
+  "indexed_question_locations": 7,
+  "approved_practice_questions": 0,
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "chapters": [
+        {
+          "chapter_id": 10,
+          "title": "Matrices up to Order 3",
+          "order": 1,
+          "provisionally_tagged": 1,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 1,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [
+            2025
+          ],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 5,
+          "title": "Determinants up to Order 3",
+          "order": 2,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 8,
+          "title": "Complex Numbers",
+          "order": 3,
+          "provisionally_tagged": 2,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 2,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [
+            2016,
+            2025
+          ],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 4,
+          "title": "Coordinate Geometry",
+          "order": 4,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 7,
+          "title": "Vector Algebra",
+          "order": 5,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 9,
+          "title": "Differential Calculus",
+          "order": 6,
+          "provisionally_tagged": 1,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 1,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [
+            2025
+          ],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 42,
+          "title": "Application of Derivative",
+          "order": 7,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 6,
+          "title": "Partial Differentiation",
+          "order": 8,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 3,
+          "title": "Integral Calculus",
+          "order": 9,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 2,
+          "title": "Ordinary Differential Equations",
+          "order": 10,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 1,
+          "title": "Probability",
+          "order": 11,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        }
+      ]
+    },
+    {
+      "name": "Physics",
+      "chapters": [
+        {
+          "chapter_id": 11,
+          "title": "Units, Dimension, and Measurement",
+          "order": 1,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 12,
+          "title": "Kinematics",
+          "order": 2,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 13,
+          "title": "Laws of Motion",
+          "order": 3,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 14,
+          "title": "Work, Power, Energy",
+          "order": 4,
+          "provisionally_tagged": 1,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 1,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [
+            2015
+          ],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 15,
+          "title": "Gravitation",
+          "order": 5,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 16,
+          "title": "Elasticity",
+          "order": 6,
+          "provisionally_tagged": 2,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 2,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [
+            2015,
+            2017
+          ],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 17,
+          "title": "Surface Tension",
+          "order": 7,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 18,
+          "title": "Fluid Mechanics / Hydrostatics",
+          "order": 8,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 19,
+          "title": "Thermal Expansion of Solid",
+          "order": 9,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 20,
+          "title": "Transmission of Heat",
+          "order": 10,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 21,
+          "title": "Thermodynamics",
+          "order": 11,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 22,
+          "title": "Reflection of Light",
+          "order": 12,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 23,
+          "title": "Refraction of Light",
+          "order": 13,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 24,
+          "title": "Lens",
+          "order": 14,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 25,
+          "title": "Photoelectricity",
+          "order": 15,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        }
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "chapters": [
+        {
+          "chapter_id": 26,
+          "title": "Atomic Structure",
+          "order": 1,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 27,
+          "title": "Chemical Bonding",
+          "order": 2,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 28,
+          "title": "Acids, Bases & Salts",
+          "order": 3,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 29,
+          "title": "Oxidation, Reduction, Electrochemistry",
+          "order": 4,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 30,
+          "title": "Chemical Equilibrium",
+          "order": 5,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 31,
+          "title": "Metallurgy",
+          "order": 6,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 32,
+          "title": "Water",
+          "order": 7,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 33,
+          "title": "Organic Chemistry",
+          "order": 8,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        }
+      ]
+    },
+    {
+      "name": "Electrical and Electronics Fundamentals",
+      "chapters": [
+        {
+          "chapter_id": 34,
+          "title": "Electrical Components, Measuring Instruments",
+          "order": 1,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 35,
+          "title": "Transformers",
+          "order": 2,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 36,
+          "title": "Electrical Machines",
+          "order": 3,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 37,
+          "title": "DC Sources and Circuits",
+          "order": 4,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 38,
+          "title": "AC Sources and Circuits",
+          "order": 5,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 39,
+          "title": "Basic Semiconductor Devices",
+          "order": 6,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 40,
+          "title": "Analog Circuits",
+          "order": 7,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        },
+        {
+          "chapter_id": 41,
+          "title": "Digital Electronics",
+          "order": 8,
+          "provisionally_tagged": 0,
+          "by_exam": {
+            "JELET": 0,
+            "JEE Main": 0,
+            "JEE Advanced": 0,
+            "WBJEE": 0
+          },
+          "approved_questions": 0,
+          "source_years_of_different_questions": [],
+          "confirmed_repetition_years": []
+        }
+      ]
+    }
+  ]
+}
