@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>PRIMEXA JELET | Student Portal</title><style>*{box-sizing:border-box}body{margin:0;background:#f0f7ff;color:#17254d;font:16px/1.5 system-ui}header{background:#1946cf;color:white;padding:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}main{max-width:1100px;margin:auto;padding:20px}.panel,article{background:white;padding:24px;border-radius:18px;box-shadow:0 4px 18px #12345615;margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}article{border-top:7px solid #08b9ae}article:nth-child(2n){border-color:#ffb900}button{background:#1745c7;color:white;border:0;padding:12px 18px;border-radius:10px;font:inherit;cursor:pointer;margin:4px}button:disabled{opacity:.5}input{display:block;width:100%;padding:12px;border:1px solid #aabbd1;border-radius:8px;margin:6px 0 16px;font:inherit}a{color:inherit}h1{line-height:1.2}.hero{background:linear-gradient(120deg,#1946cf,#008f9c);color:white}.notice{background:#fff1b4;padding:12px;border-radius:10px}[hidden]{display:none!important}</style></head><body><header><strong>PRIMEXA JELET · Student Portal</strong><a href="index.html">Public website</a></header><main><section class="panel" id="auth"><h1>Student access</h1><p class="notice" id="configNotice">Authentication requires the independent JELET database configuration.</p><form id="form"><label>Email<input type="email" id="email" required autocomplete="email"></label><label>Password<input type="password" id="password" minlength="8" required autocomplete="current-password"></label><button type="submit" id="login" disabled>Sign in</button><button type="button" id="signup" disabled>Create account</button><button type="button" id="recover" disabled>Reset password</button></form><button id="preview" type="button">View dashboard preview</button></section><p id="status" role="status" aria-live="polite"></p><section id="dashboard" hidden><div class="panel hero"><h1>Your JELET 2026 learning dashboard</h1><p id="identity"></p><button id="logout">Exit dashboard</button></div><p class="notice" id="access">Preview only. Enrolment and learning content are not yet enabled.</p><div id="ownerPanel" class="panel" hidden><h2>Owner access verified</h2><p>Your JELET administrator role is active. The full admin dashboard remains under construction.</p></div><div class="grid" id="subjects"></div><article><h2>Common doubt-clearing window</h2><p>One window for all subjects and chapters.</p><button disabled>Open doubts — pending</button></article><article><h2>Final mock examination</h2><p>Available after completing all learning and comprehensive practice. No separate qualifying test.</p><button disabled>Mock exam — locked</button></article></section></main><script type="module">
+const $=id=>document.getElementById(id);let client=null;const status=t=>$('status').textContent=t;const subjects=['Mathematics','Physics','Chemistry','Electrical & Electronics Fundamentals'];for(const name of subjects){const a=document.createElement('article');const h=document.createElement('h2');h.textContent=name;a.append(h);for(const label of ['Chapter-wise interactive learning','Previous-year question PDFs','Comprehensive interactive practice']){const p=document.createElement('p');p.textContent=label+' — pending content';a.append(p)}$('subjects').append(a)}
+
+let preview=false;
+function show(user,admin=false,enrolled=false){
+  $('auth').hidden=true;$('dashboard').hidden=false;
+  $('identity').textContent=user?'Signed in: '+user.email:'Guest preview (no account access)';
+  $('ownerPanel').hidden=!admin;
+  $('access').textContent=!user?'This is a visual preview. It does not grant student access.':admin?'Owner account authenticated. Course material and administrative features are being developed.':enrolled?'Enrolment confirmed. Learning content will be activated when published.':'Signed in, but your course enrolment is not active. You cannot access paid material.';
+}
+function hide(){preview=false;$('auth').hidden=false;$('dashboard').hidden=true;$('ownerPanel').hidden=true}
+async function loadAuthenticatedUser(){
+  if(!client||preview)return;
+  const {data:{user},error}=await client.auth.getUser();
+  if(error||!user){hide();return}
+  const [ar,er]=await Promise.all([client.rpc('is_jelet_admin'),client.rpc('jelet_enrolled')]);
+  if(ar.error||er.error){status('Signed in, but role verification failed. Please contact support.');show(user,false,false);return}
+  show(user,ar.data===true,er.data===true);
+}
+$('preview').onclick=()=>{preview=true;show(null)};
+$('logout').onclick=async()=>{
+  if(preview){hide();return}
+  if(client){const {error}=await client.auth.signOut();if(error){status(error.message);return}}
+  hide();status('Signed out.');
+};
+try {
+  const response=await fetch('./student-config.json',{cache:'no-store'});
+  if(!response.ok)throw Error('Configuration unavailable');
+  const cfg=await response.json();
+  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(cfg.supabaseUrl)||!/^sb_publishable_/.test(cfg.supabaseAnonKey))throw Error('Invalid configuration');
+  const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
+  client=createClient(cfg.supabaseUrl,cfg.supabaseAnonKey);
+  $('configNotice').hidden=true;
+  for(const id of ['login','signup','recover'])$(id).disabled=false;
+  await loadAuthenticatedUser();
+  client.auth.onAuthStateChange((event)=>{
+    if(event==='SIGNED_OUT'){hide();return}
+    if(event==='SIGNED_IN'||event==='TOKEN_REFRESHED'){
+      setTimeout(()=>{preview=false;loadAuthenticatedUser().catch(()=>status('Could not verify account access.'))},0);
+    }
+    if(event==='PASSWORD_RECOVERY')status('Open password recovery using the recovery link. Reset form activation is pending the redirect allowlist.');
+  });
+}catch(e){status('Sign-in is temporarily unavailable. Dashboard preview works without authentication.')}
+$('form').onsubmit=async e=>{
+  e.preventDefault();if(!client)return;
+  $('login').disabled=true;
+  try{
+    const {error}=await client.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});
+    if(error)throw error;
+    preview=false;await loadAuthenticatedUser();status('Login successful.');
+  }catch(e){status('Sign-in failed: '+e.message)}finally{$('login').disabled=false}
+};
+$('signup').onclick=async()=>{
+  if(!client||!$('form').reportValidity())return;
+  $('signup').disabled=true;
+  try{
+    const {error}=await client.auth.signUp({email:$('email').value.trim(),password:$('password').value,options:{emailRedirectTo:location.origin+'/student.html'}});
+    if(error)throw error;
+    status('Registration submitted. Check your email for verification. This does not automatically grant course access.');
+  }catch(e){status('Registration failed: '+e.message)}finally{$('signup').disabled=false}
+};
+$('recover').onclick=async()=>{
+  if(!client||!$('email').reportValidity())return;
+  $('recover').disabled=true;
+  try{
+    const {error}=await client.auth.resetPasswordForEmail($('email').value.trim(),{redirectTo:location.origin+'/student.html'});
+    if(error)throw error;
+    status('If the account exists, password recovery instructions will arrive by email. Recovery completion requires URL allowlisting.');
+  }catch(e){status('Recovery request failed: '+e.message)}finally{$('recover').disabled=false}
+};
+
+</script></body></html>
