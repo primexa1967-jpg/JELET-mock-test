@@ -6,15 +6,64 @@
     "2016 and 2020 Engineering JELET papers are not listed on the inspected archive.",
     "JEE papers contain other subjects in addition to Physics; no Physics-only JEE conversion has been made.",
     "JEE Main PDFs have not yet been independently verified and are not in this list.",
-    "Strict 2015-onward cutoff: no 2014 or earlier papers are included."
+    "Strict 2015-onward cutoff: no 2014 or earlier papers are included.",
+    "JELET 2026 is intentionally blank / excluded at owner's request.",
+    "JEE Advanced supplementary PDFs contain Mathematics, Physics and Chemistry together.",
+    "JEE Main remains outside this verified official-direct-PDF catalogue.",
+    "Older archived years or years not listed by the authority are not fabricated."
   ],
   "papers": [
+    {
+      "exam": "JEE Advanced",
+      "year": 2025,
+      "title": "JEE Advanced 2025 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2025,
+      "title": "JEE Advanced 2025 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
     {
       "exam": "JELET",
       "year": 2025,
       "title": "JELET 2025 Engineering & Technology Paper I — Physics included",
       "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512161802442791.pdf",
       "pdfType": "Official Engineering/Technology complete paper — Physics section included.",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2025,
+      "title": "WBJEE 2025 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/20251222595727398.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2024,
+      "title": "JEE Advanced 2024 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2024_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2024,
+      "title": "JEE Advanced 2024 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2024_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
       "official": true,
       "subject": "Physics"
     },
@@ -28,11 +77,65 @@
       "subject": "Physics"
     },
     {
+      "exam": "WBJEE",
+      "year": 2024,
+      "title": "WBJEE 2024 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024121353.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2023,
+      "title": "JEE Advanced 2023 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2023_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2023,
+      "title": "JEE Advanced 2023 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2023_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
       "exam": "JELET",
       "year": 2023,
       "title": "JELET 2023 Engineering & Technology Paper I — Physics included",
       "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf",
       "pdfType": "Official Engineering/Technology complete paper — Physics section included.",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2023,
+      "title": "WBJEE 2023 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/01/2024010970.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2022,
+      "title": "JEE Advanced 2022 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2022_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2022,
+      "title": "JEE Advanced 2022 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2022_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
       "official": true,
       "subject": "Physics"
     },
@@ -46,11 +149,83 @@
       "subject": "Physics"
     },
     {
+      "exam": "WBJEE",
+      "year": 2022,
+      "title": "WBJEE 2022 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111596.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2021,
+      "title": "JEE Advanced 2021 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2021_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2021,
+      "title": "JEE Advanced 2021 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2021_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
       "exam": "JELET",
       "year": 2021,
       "title": "JELET 2021 Engineering & Technology Paper I — Physics included",
       "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111536-1.pdf",
       "pdfType": "Official Engineering/Technology complete paper — Physics section included.",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2020,
+      "title": "JEE Advanced 2020 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2020_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2020,
+      "title": "JEE Advanced 2020 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2020_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2020,
+      "title": "WBJEE 2020 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111570.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2019,
+      "title": "JEE Advanced 2019 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2019_1_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2019,
+      "title": "JEE Advanced 2019 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2019_2_English.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
       "official": true,
       "subject": "Physics"
     },
@@ -64,6 +239,33 @@
       "subject": "Physics"
     },
     {
+      "exam": "WBJEE",
+      "year": 2019,
+      "title": "WBJEE 2019 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111547.pdf",
+      "pdfType": "Official WBJEE combined Physics & Chemistry paper; supplementary practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2018,
+      "title": "JEE Advanced 2018 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2018_1.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2018,
+      "title": "JEE Advanced 2018 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2018_2.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
       "exam": "JELET",
       "year": 2018,
       "title": "JELET 2018 Engineering & Technology Paper I — Physics included",
@@ -73,11 +275,47 @@
       "subject": "Physics"
     },
     {
+      "exam": "JEE Advanced",
+      "year": 2017,
+      "title": "JEE Advanced 2017 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2017_1.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2017,
+      "title": "JEE Advanced 2017 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2017_2.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
       "exam": "JELET",
       "year": 2017,
       "title": "JELET 2017 Engineering & Technology Paper I — Physics included",
       "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111594.pdf",
       "pdfType": "Official Engineering/Technology complete paper — Physics section included.",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2016,
+      "title": "JEE Advanced 2016 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2016_1.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
+      "official": true,
+      "subject": "Physics"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2016,
+      "title": "JEE Advanced 2016 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2016_2.pdf",
+      "pdfType": "Official complete paper including Physics; supplementary advanced practice",
       "official": true,
       "subject": "Physics"
     },
@@ -109,5 +347,5 @@
       "subject": "Physics"
     }
   ],
-  "range": "2015 onward only"
+  "range": "2015–2025 (strict); 2026 JELET entry deliberately omitted"
 }
