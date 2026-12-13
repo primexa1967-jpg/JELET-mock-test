@@ -1,10 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Common Doubt Clearing | PRIMEXA JELET</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#eef7ff;color:#14254e;font:16px/1.55 system-ui,sans-serif}header{background:#1847c7;color:white;padding:18px 5%}header a{color:#fff}main{max-width:950px;margin:auto;padding:20px}.panel{background:white;border-radius:16px;margin:18px 0;padding:22px;box-shadow:0 4px 18px #142e4d16}h1{line-height:1.2}h2{color:#047f8b}textarea,input,select{display:block;width:100%;border:1px solid #9aacbe;border-radius:9px;padding:12px;margin:7px 0 15px;font:inherit}button{border:0;background:#1745c7;color:white;padding:12px 18px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer}button:disabled{opacity:.6;cursor:default}.note{background:#fff1b3;padding:12px;border-radius:10px}.entry{padding:15px 0;border-top:1px solid #dbe6f3;overflow-wrap:anywhere}.answer{background:#ddf8ef;border-radius:10px;padding:12px}.pending{color:#775b00}small{color:#53677d}[hidden]{display:none!important}</style></head>
 <body><header><strong>PRIMEXA JELET · Common Doubt Clearing</strong> &nbsp; <a href="student.html">Student dashboard</a> &nbsp; <a href="index.html">Home</a></header><main>
-<section class="panel"><h1>Ask a question</h1><p class="note">One doubt-clearing system covers all JELET subjects and chapters. You must be signed in and enrolled to submit.</p><p id="identity" role="status">Checking secure login...</p><form id="askForm" hidden><label>Related chapter (optional)<select id="chapter"><option value="">General JELET question</option></select></label><label>Your question<textarea id="question" rows="5" minlength="10" maxlength="3000" required placeholder="Write the exact concept or numerical step you need explained. Do not include personal contact details."></textarea></label><button type="submit" id="submit">Submit doubt</button></form><p id="message" role="status" aria-live="polite"></p></section>
+<section class="panel"><h1>Ask a question</h1><p class="note">One doubt-clearing system covers all JELET subjects and chapters. You must be signed in and enrolled to submit.</p><p id="identity" role="status">Checking secure login...</p><form id="askForm" hidden><label>Related chapter (optional)<select id="chapter"><option value="">General JELET question</option></select></label><label>Your question<textarea id="question" rows="5" minlength="10" maxlength="3000" required placeholder="Write the exact concept or numerical step you need explained. Do not include personal contact details."></textarea></label><button type="submit" id="submit">Submit doubt</button><button type="button" id="findMaterial">Find answer in study materials</button></form><div id="suggestions" class="panel" hidden aria-live="polite"><h2>Related study material and verified answers</h2><p id="suggestionStatus"></p><div id="suggestionResults"></div></div><p id="message" role="status" aria-live="polite"></p></section>
 <section class="panel"><h2 id="listTitle">My questions and answers</h2><div id="list"><p>Sign in to view your doubts.</p></div><button id="refresh" hidden>Refresh questions</button></section></main>
 <script type="module">
-const $=id=>document.getElementById(id);let client,user,admin=false,enrolled=false;
+const $=id=>document.getElementById(id);let client,user,admin=false,enrolled=false;let studyIndex=[];
 function txt(el,s){el.textContent=s}function error(e){txt($('message'),e?.message||String(e))}
 try{
   const conf=await fetch('./student-config.json',{cache:'no-store'});if(!conf.ok)throw Error('Site authentication configuration unavailable');
@@ -20,7 +20,62 @@ try{
   else txt($('message'),'Your account has no active enrolment. You cannot submit questions.');
   if(admin)txt($('listTitle'),'All submitted doubts — administrator view');
   await load();
+  await buildStudyIndex();
 }catch(e){txt($('identity'),e.message||'Login unavailable');}
+
+const stopwords=new Set(['what','when','where','which','how','why','does','that','this','with','from','have','will','about','into','your','could','would','there','their','please','explain','jelet','the','and','for','are','can','you']);
+const words=s=>[...new Set((s||'').toLowerCase().match(/[a-z0-9]+/g)||[])].filter(w=>w.length>=3&&!stopwords.has(w));
+function addStudyItem(kind,title,question,answer,href,chapterId,year){
+ const searchText=[title,question,answer].filter(Boolean).join(' ').slice(0,10000);
+ if(!searchText.trim())return;
+ studyIndex.push({kind,title,question,answer,href,chapterId,year,searchText:searchText.toLowerCase()});
+}
+async function buildStudyIndex(){
+ if(!client||!user||!(admin||enrolled))return;
+ studyIndex=[];
+ const [faq,lessons,notices]=await Promise.all([
+  client.from('faq').select('id,chapter_id,question,answer').eq('published',true).limit(250),
+  client.from('lessons').select('id,chapter_id,title,content').eq('published',true).limit(250),
+  client.from('notices').select('id,year,title,summary,official_url').eq('published',true).limit(150)
+ ]);
+ if(!faq.error)for(const f of faq.data||[])addStudyItem('Approved FAQ','Approved answer',f.question,f.answer,null,f.chapter_id,null);
+ if(!lessons.error)for(const l of lessons.data||[]){
+   let body='';
+   if(typeof l.content==='string')body=l.content;
+   else if(l.content!==null&&l.content!==undefined)body=JSON.stringify(l.content);
+   addStudyItem('Published lesson',l.title,'',body,null,l.chapter_id,null);
+ }
+ if(!notices.error)for(const n of notices.data||[])addStudyItem('Official notice',n.title,'',n.summary,n.official_url,null,n.year);
+}
+function renderSuggestions(){
+ const root=$('suggestionResults'),status=$('suggestionStatus');root.replaceChildren();
+ const question=$('question').value.trim();if(question.length<5){txt(status,'Please write a question first.');return}
+ const tokens=words(question),chosen=$('chapter').value;
+ if(!tokens.length){txt(status,'Please include some specific subject terms in your question.');return}
+ const norm=question.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+ const scored=studyIndex.map(d=>{
+   const hit=tokens.filter(t=>d.searchText.includes(t)).length;
+   const overlap=hit/Math.max(tokens.length,1);
+   const exact=d.question&&d.question.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()===norm;
+   const relatedChapter=chosen&&String(d.chapterId)===chosen;
+   return {...d,score:overlap+(exact?3:0)+(relatedChapter?.2:0),exact};
+ }).filter(d=>d.score>=0.5||d.exact).sort((a,b)=>b.score-a.score).slice(0,5);
+ if(!scored.length){txt(status,'No adequately matching published material found. Submit your question for administrator review.');return}
+ txt(status,'These are matches from published JELET study materials and verified notices, not a generated AI answer. Check the source before relying on a match.');
+ for(const d of scored){
+   const item=document.createElement('div');item.className='entry';
+   const h=document.createElement('strong');h.textContent=d.kind+': '+d.title;item.append(h);
+   const p=document.createElement('p');
+   const snippet=d.kind==='Approved FAQ'&&d.exact?d.answer:(d.question?d.question+' — ':'')+(d.answer||'').slice(0,350);
+   p.textContent=snippet||'This published material may be relevant.';item.append(p);
+   if(d.kind==='Approved FAQ'&&d.exact){const flag=document.createElement('small');flag.textContent='Exact match to an admin-approved answer';item.append(flag)}
+   if(d.year){const y=document.createElement('small');y.textContent='Exam year: '+d.year;item.append(y)}
+   if(d.href&&/^https:\/\//.test(d.href)){const a=document.createElement('a');a.href=d.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open official source';item.append(a)}
+   root.append(item);
+ }
+}
+$('findMaterial').onclick=async()=>{if(!client||!user)return;const el=$('suggestions');el.hidden=false;txt($('suggestionStatus'),'Searching published material...');await buildStudyIndex();renderSuggestions();};
+
 async function load(){
   if(!client||!user||!(admin||enrolled))return;
   txt($('list'),'Loading questions...');
