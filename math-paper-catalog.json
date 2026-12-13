@@ -1,0 +1,238 @@
+{
+  "updated": "2026-12-13",
+  "subject": "Mathematics",
+  "range": "Official JELET archive available 2017–2025; official WBJEE Mathematics 2014–2015; official IIT-JEE/JEE Advanced 2007–2015",
+  "limitations": [
+    "No official JELET 2015 or earlier paper was listed in the inspected WBJEEB archive.",
+    "2020 JELET Engineering paper was not listed on the inspected official archive.",
+    "JEE Main PDFs are not yet indexed; only verified official IIT-JEE/JEE Advanced and WBJEE PDFs are included.",
+    "Cross-exam papers are for supplementary mathematics practice, not JELET previous-year questions.",
+    "JELET and IIT-JEE/JEE Advanced PDFs are complete original papers; they contain subjects other than Mathematics."
+  ],
+  "papers": [
+    {
+      "exam": "JELET",
+      "year": 2025,
+      "title": "JELET 2025 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512161802442791.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2024,
+      "title": "JELET 2024 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120234.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2023,
+      "title": "JELET 2023 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2022,
+      "title": "JELET 2022 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111591-3.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2021,
+      "title": "JELET 2021 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111536-1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2019,
+      "title": "JELET 2019 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111582-1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2018,
+      "title": "JELET 2018 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111538-1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "JELET",
+      "year": 2017,
+      "title": "JELET 2017 Engineering & Technology Paper I",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111594.pdf",
+      "pdfType": "Official complete paper; Mathematics section included",
+      "official": true
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2015,
+      "title": "WBJEE 2015 Mathematics paper",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111515.pdf",
+      "pdfType": "Official Mathematics-only paper; supplementary practice",
+      "official": true
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2014,
+      "title": "WBJEE 2014 Mathematics paper",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111520.pdf",
+      "pdfType": "Official Mathematics-only paper; supplementary practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2007,
+      "title": "IIT-JEE 2007 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2007_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2007,
+      "title": "IIT-JEE 2007 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2007_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2008,
+      "title": "IIT-JEE 2008 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2008_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2008,
+      "title": "IIT-JEE 2008 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2008_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2009,
+      "title": "IIT-JEE 2009 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2009_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2009,
+      "title": "IIT-JEE 2009 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2009_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2010,
+      "title": "IIT-JEE 2010 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2010_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2010,
+      "title": "IIT-JEE 2010 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2010_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2011,
+      "title": "IIT-JEE 2011 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2011_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2011,
+      "title": "IIT-JEE 2011 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2011_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2012,
+      "title": "IIT-JEE 2012 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2012_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "IIT-JEE",
+      "year": 2012,
+      "title": "IIT-JEE 2012 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2012_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2013,
+      "title": "JEE Advanced 2013 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2013_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2013,
+      "title": "JEE Advanced 2013 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2013_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2014,
+      "title": "JEE Advanced 2014 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2014_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2014,
+      "title": "JEE Advanced 2014 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2014_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2015,
+      "title": "JEE Advanced 2015 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2015_1.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2015,
+      "title": "JEE Advanced 2015 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2015_2.pdf",
+      "pdfType": "Official complete paper; Mathematics section included; supplementary advanced practice",
+      "official": true
+    }
+  ]
+}
