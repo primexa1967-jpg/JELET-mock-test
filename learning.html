@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JELET Learning Roadmap | PRIMEXA Learning</title>
+<meta name="description" content="Browse the PRIMEXA JELET subject-wise syllabus, current interactive lessons, and previous-year paper libraries.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#172a50;font:16px/1.55 system-ui,sans-serif}
+header{background:#1745c7;color:white;padding:12px max(4%,16px);display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+header a{color:white}header img{height:48px;width:auto;max-width:170px;object-fit:contain}
+nav{display:flex;gap:14px;flex-wrap:wrap}main{max-width:1100px;margin:auto;padding:20px}
+.hero{border-radius:20px;background:linear-gradient(115deg,#1745c7,#087eaa);padding:26px;color:white}
+h1{margin:.3rem 0;font-size:clamp(28px,4vw,43px);line-height:1.15}
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:24px 0}
+label{display:block;font-weight:650}input,select{display:block;width:min(100%,350px);padding:11px;margin-top:5px;border:1px solid #91a7c7;border-radius:9px;background:white;font:inherit}
+.summary{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}.stat{background:white;border-radius:13px;padding:12px 18px;min-width:150px;box-shadow:0 3px 12px #142e5812}
+.stat strong{display:block;font-size:25px;color:#1745c7}
+.subject{background:white;border:1px solid #d9e4f2;border-radius:16px;margin:18px 0;padding:20px;box-shadow:0 3px 12px #142e5812}
+.subject h2{margin:0 0 10px}ol{padding-left:26px;margin:8px 0}li{padding:12px 6px;border-bottom:1px solid #e1eaf5}li:last-child{border-bottom:0}
+.lesson-status{display:inline-block;border-radius:20px;background:#fff1bd;padding:3px 10px;font-size:13px;font-weight:700;margin:4px 0 0 10px}
+.lesson-status.ready{background:#dbf7e7;color:#115936}
+a{color:#164ac1}a.action{display:inline-block;margin-top:8px;background:#1745c7;color:#fff;padding:9px 15px;border-radius:9px;text-decoration:none;font-weight:700}
+.note{border-left:4px solid #df9f16;background:#fff5cf;border-radius:8px;padding:13px;margin:16px 0}
+#status{min-height:1.5em}footer{padding:20px;text-align:center;color:#4b6181}
+@media(max-width:540px){.subject{padding:14px}header{padding:12px}nav{gap:8px}}
+</style>
+</head>
+<body>
+<header>
+<a href="https://primexalearning.in/" aria-label="PRIMEXA Learning homepage" style="background:#fff;border-radius:10px;padding:5px 10px;display:inline-flex"><img src="https://primexalearning.in/logo-primexa.png" alt="PRIMEXA official logo"></a>
+<nav aria-label="Main"><a href="index.html">JELET Home</a><a href="student.html">Student login</a><a href="syllabus.html">Syllabus</a><a href="doubts.html">Ask doubts</a></nav>
+</header>
+<main>
+<section class="hero">
+<p>PRIMEXA JELET · Paper I · 2026 reference syllabus</p>
+<h1>Chapter-by-chapter learning roadmap</h1>
+<p>Explore Mathematics, Physics, Chemistry and Electrical &amp; Electronics Fundamentals. Available lessons are clearly identified; unpublished lessons and the final mock remain locked.</p>
+</section>
+<p class="note">The 2026 syllabus is a reference baseline. For official updates and the complete topic descriptions, consult the <a href="https://wbjeeb.nic.in/jelet/" target="_blank" rel="noopener noreferrer">WBJEEB JELET website</a>. This roadmap is not an official examination resource.</p>
+<section class="summary" id="stats" aria-label="Availability summary"></section>
+<div class="controls">
+<label for="subject">Filter subject<select id="subject"><option value="">All subjects</option></select></label>
+<label for="search">Find a chapter<input id="search" type="search" placeholder="e.g. matrices, mechanics" autocomplete="off"></label>
+</div>
+<p id="status" role="status" aria-live="polite">Loading chapter roadmap…</p>
+<div id="list"></div>
+<section class="subject">
+<h2>Previous-year papers</h2><p><a class="action" href="jee-main-papers.html">Browse JEE Main 2015–2025 PDF Window</a></p>
+<p>Use the subject-specific paper libraries. Historical papers are separate from PRIMEXA interactive practice.</p>
+<p><a href="math-papers.html">Mathematics</a> · <a href="physics-papers.html">Physics</a> · <a href="chemistry-papers.html">Chemistry</a> · <a href="electrical-papers.html">Electrical &amp; Electronics</a></p>
+</section>
+</main>
+<footer>PRIMEXA Learning · The final mock is not available until it is implemented and verified.</footer>
+<script type="module">
+const $=id=>document.getElementById(id);
+let subjects=[],chapters=[],ready=new Set(),access=false;
+const text=(t,v)=>{t.textContent=String(v)};
+function element(tag,cls,label){const e=document.createElement(tag);if(cls)e.className=cls;if(label!==undefined)text(e,label);return e}
+function metric(label,num){const e=element('div','stat');e.append(element('strong',null,num),element('span',null,label));$('stats').append(e)}
+function render(){
+ const selected=$('subject').value,term=$('search').value.trim().toLowerCase();
+ $('list').replaceChildren();let visible=0;
+ for(const sub of subjects){
+  if(selected&&String(sub.id)!==selected)continue;
+  const items=chapters.filter(ch=>ch.subject_id===sub.id&&(!term||ch.title.toLowerCase().includes(term)||sub.name.toLowerCase().includes(term)));
+  if(!items.length)continue;
+  visible+=items.length;
+  const section=element('section','subject');const h=element('h2',null,sub.name);section.append(h);
+  section.append(element('p',null,items.length+' syllabus chapters shown'));
+  const list=element('ol');
+  for(const ch of items){
+    const item=element('li');item.append(element('strong',null,ch.title));
+    const published=ready.has(ch.id);
+    item.append(element('span','lesson-status'+(published?' ready':''),published?'Interactive lesson available':'Lesson in development'));
+    if(published){
+      // Matrices is the only currently implemented interactive content route.
+      if(sub.name==='Mathematics'&&/matrices/i.test(ch.title)){
+        const link=element('a','action',access?'Open Matrices lesson':'Sign in to access lesson');
+        link.href=access?'matrices.html':'student.html';item.append(element('div'));item.lastElementChild.append(link);
+      }else{
+        item.append(element('p',null,'Published content is available through the enrolled student portal.'));
+      }
+    }
+    list.append(item);
+  }
+  section.append(list);$('list').append(section);
+ }
+ text($('status'),visible?visible+' chapters match your selection.':'No matching published syllabus chapters.');
+}
+try{
+ const response=await fetch('./student-config.json',{cache:'no-store'});
+ if(!response.ok)throw Error('JELET configuration unavailable');
+ const config=await response.json();
+ if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.supabaseUrl)||!/^sb_publishable_/.test(config.supabaseAnonKey))throw Error('Invalid public configuration');
+ const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.81.1/+esm');
+ const db=createClient(config.supabaseUrl,config.supabaseAnonKey);
+ const [s,c]=await Promise.all([
+  db.from('subjects').select('id,name,sort_order').order('sort_order'),
+  db.from('chapters').select('id,subject_id,title,sort_order').eq('published',true).order('sort_order')
+ ]);
+ if(s.error||c.error)throw Error('Unable to read published syllabus');
+ subjects=s.data||[];chapters=c.data||[];
+ const {data:{user}}=await db.auth.getUser();
+ if(user){
+  const [a,e]=await Promise.all([db.rpc('is_jelet_admin'),db.rpc('jelet_enrolled')]);
+  access=!a.error&&!e.error&&(a.data===true||e.data===true);
+  if(access){
+   const lessons=await db.from('lessons').select('chapter_id').eq('published',true);
+   if(!lessons.error)ready=new Set((lessons.data||[]).map(x=>x.chapter_id));
+  }
+ }
+ // Public visitors should see lesson availability without accessing protected lesson contents.
+ // As of this review the only verified published interactive lesson is Matrices.
+ if(!access){
+  for(const ch of chapters){const sub=subjects.find(x=>x.id===ch.subject_id);
+   if(sub?.name==='Mathematics'&&/matrices/i.test(ch.title))ready.add(ch.id)}
+ }
+ for(const sub of subjects){const o=element('option',null,sub.name);o.value=String(sub.id);$('subject').append(o)}
+ metric('Subjects',subjects.length);metric('Syllabus chapters',chapters.length);
+ metric('Available interactive lesson',ready.size);
+ $('subject').addEventListener('change',render);$('search').addEventListener('input',render);render();
+}catch(error){
+ text($('status'),'Roadmap is temporarily unavailable. Check the official syllabus and try again.');
+ const link=element('a',null,'Open 2026 syllabus');link.href='syllabus.html';$('list').append(link);
+}
+</script>
+</body>
+</html>

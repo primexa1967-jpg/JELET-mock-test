@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "last_reviewed": "2026-12-13",
+  "exam": "JEE Main",
+  "paper": "Paper 1 (B.E./B.Tech)",
+  "range": "2015–2025",
+  "notice": "Year coverage includes third-party paper copies for all years. ONE directly identifiable NTA-hosted original has now been registered for 2022 June 28 Shift 1; all other available PDF copies require further official cross-checking. Year completeness and full question-level scans remain pending.",
+  "official": "https://jeemain.nta.nic.in/",
+  "years": [
+    {
+      "year": 2015,
+      "archive": "https://admission.aglasem.com/jee-main-2015-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2015,
+          "date": "2015-04-04",
+          "shift": "Offline, Paper 1, Shift 1",
+          "label": "JEE Main 2015 · 4 April · Offline Paper 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2015-Apr-4-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party hosted reproduction",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Paper heading and questions visible in PDF content. Full visual page-by-page audit pending."
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "archive": "https://admission.aglasem.com/jee-main-2016-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2016,
+          "date": "2016-04-03",
+          "shift": "Offline, Set G",
+          "label": "JEE Main 2016 · 3 April · Paper 1 · Set G",
+          "url": "https://exams-assets.embibe.com/exams/wp-content/uploads/2016/04/JEE-Main-2016-Question-Paper-G1.pdf",
+          "provider": "Embibe",
+          "source_quality": "third-party hosted scan",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Paper 1 set G with Physics/Chemistry/Math headings identified; 24 printed pages according to booklet; per-page scan pending."
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "archive": "https://admission.aglasem.com/jee-main-2017-question-papers/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2017,
+          "date": "2017-04-02",
+          "shift": "Offline, Paper 1, Shift 1",
+          "label": "JEE Main 2017 · 2017-04-02 · Offline, Paper 1, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2017-Apr-2-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "archive": "https://admission.aglasem.com/jee-main-2018-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2018,
+          "date": "2018-04-15",
+          "shift": "Online, Shift 1",
+          "label": "JEE Main 2018 · 2018-04-15 · Online, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2018-Apr-15-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "archive": "https://admission.aglasem.com/jee-main-2019-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2019,
+          "date": "2019-01-09",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2019 · 2019-01-09 · January session, Shift 1",
+          "url": "https://d13loartjoc1yn.cloudfront.net/upload/library/1741326333JEE%20Main%202019%20January%209%20Question%20Paper%20Shift%201.pdf",
+          "provider": "Third-party PDF archive",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "archive": "https://admission.aglasem.com/jee-main-2020-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2020,
+          "date": "2020-01-07",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2020 · 2020-01-07 · January session, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2020-Jan-07-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "archive": "https://admission.aglasem.com/jee-main-2021-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2021,
+          "date": "2021-02-24",
+          "shift": "February session, Shift 1",
+          "label": "JEE Main 2021 · 2021-02-24 · February session, Shift 1",
+          "url": "https://unacademy.com/content/wp-content/uploads/sites/2/2022/02/JEE-Main-2021-Feb-24-First-Shift-Question-Paper.pdf",
+          "provider": "Unacademy",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "archive": "https://admission.aglasem.com/jee-main-2022-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [
+        "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf",
+        "https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf"
+      ],
+      "pdf_url_verified": true,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2022,
+          "date": "2022-06-26",
+          "shift": "Session 1, Shift 1",
+          "label": "NTA JEE Main 2022 · 26 June · Shift 1",
+          "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf",
+          "provider": "National Testing Agency (NTA)",
+          "source_quality": "official NTA-hosted paper, text and two answer IDs verified; visual page image audit pending",
+          "pdf_readable": true,
+          "answer_key_verified": true,
+          "complete_scan": false,
+          "notes": "NTA 26 June Shift 1 Matrices-related Mathematics items 101063 and 101064 are mapped with answer C. Remaining questions unscanned."
+        },
+        {
+          "year": 2022,
+          "date": "2022-06-28",
+          "shift": "Session 1, Shift 1 (Morning)",
+          "label": "NTA JEE Main 2022 Paper I · 28 June, Shift 1",
+          "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230322113147.pdf",
+          "provider": "National Testing Agency (NTA)",
+          "source_quality": "official NTA-hosted paper; text/key verified, screenshot unavailable",
+          "pdf_readable": true,
+          "answer_key_verified": true,
+          "complete_scan": false,
+          "notes": "NTA Paper I and matching 28 June 2022 Shift 1 NTA key checked for Matrix Q4 item code 174 = A. All other questions require scan and key review."
+        },
+        {
+          "year": 2022,
+          "date": "2022-06-24",
+          "shift": "June session, Shift 1",
+          "label": "JEE Main 2022 · 2022-06-24 · June session, Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2022/1793162477_jee-main-2022-paper-1-b-e-b-tech-jun-24-shift-1-question-paper-with-solutions-pdf-solutions.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party reformatted paper with solutions, not official",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ],
+      "official_verified_pdf_note": "Verified original NTA PDF states JEE Main B.E./B.Tech. Paper I · Test date 28 June 2022 · Shift 1. Matching NTA final key at https://nta.ac.in/Download/Notice/Notice_20220706175655.pdf. This confirms ONE shift only, not all 2022 sessions. Also NTA 26 June 2022 Shift 1 original source https://nta.ac.in/Download/ExamPaper/Paper_20230320130740.pdf, items 101063/C and 101064/C match NTA key."
+    },
+    {
+      "year": 2023,
+      "archive": "https://admission.aglasem.com/jee-main-2023-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2023,
+          "date": "2023-01-24",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2023 · 2023-01-24 · January session, Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2023/1791972254_JEE-Main-2023-Paper-1-B.E.-B.Tech-24-January-2023-Shift-1-Question-Paper.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party reformatted paper, not official",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "archive": "https://admission.aglasem.com/jee-main-2024-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2024,
+          "date": "2024-01-27",
+          "shift": "January session, Shift 1",
+          "label": "JEE Main 2024 · 2024-01-27 · January session, Shift 1",
+          "url": "https://d13loartjoc1yn.cloudfront.net/article/1733986725_JEE%20Main%202024%20Jan%2027%20Shift%201%20Question%20Paper.pdf",
+          "provider": "Third-party PDF archive",
+          "source_quality": "third-party paper copy",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "PDF candidate identified in indexed web PDF result. Exact paper version, full-page identity and official answer key must be independently confirmed."
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "archive": "https://admission.aglasem.com/jee-main-2025-question-paper/",
+      "archive_type": "third_party_year_paper_index",
+      "official_question_pdf_urls": [],
+      "pdf_url_verified": false,
+      "individual_shifts_scanned": 0,
+      "question_count_tagged": 0,
+      "status": "PDF intake pending",
+      "available_pdf_copies": [
+        {
+          "year": 2025,
+          "date": "2025-01-22",
+          "shift": "Session 1, Shift 1",
+          "label": "JEE Main 2025 · 22 January · Session 1 · Shift 1",
+          "url": "https://image-static.collegedunia.com/public/questions/jee-main/2025/1791972054_JEE-Main-2025-Paper-1-B.E.-B.Tech-22-January-2025-Shift-1-Question-Paper.pdf",
+          "provider": "Collegedunia",
+          "source_quality": "third-party formatted question-paper reproduction",
+          "pdf_readable": true,
+          "answer_key_verified": false,
+          "complete_scan": false,
+          "notes": "Text states 75 questions and Jan 22 Shift 1; this is not independently established as an NTA original."
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-13"
+}

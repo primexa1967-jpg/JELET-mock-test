@@ -1,0 +1,139 @@
+{
+  "updated": "2026-12-13",
+  "mandatory": true,
+  "exam": "JEE Main",
+  "scope": "Paper 1 B.E./B.Tech: Mathematics, Physics, Chemistry",
+  "year_range": "2015–2025",
+  "note": "This is a mandatory coverage checklist and official source discovery reference, not an audited list of question-paper PDFs. Official papers, dates, shifts and answer keys must each be verified before insertion into source_papers.",
+  "authorities": {
+    "nta": "https://jeemain.nta.nic.in/",
+    "nta_notices": "https://nta.ac.in/NoticeBoardArchive",
+    "nta_engineering": "https://nta.ac.in/Engineeringexam"
+  },
+  "evidence": [
+    {
+      "year": 2025,
+      "type": "NTA original notice confirming Paper 1 papers and recorded responses were displayed for answer key challenge",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20250412003547.pdf",
+      "status": "official_notice_not_full_paper"
+    },
+    {
+      "year": 2024,
+      "type": "NTA original notice for Session 2 answer key challenge / recorded responses",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20240413164854.pdf",
+      "status": "official_notice_not_full_paper"
+    }
+  ],
+  "years": [
+    {
+      "year": 2015,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "CBSE-era JEEMAIN official archives"
+    },
+    {
+      "year": 2016,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "CBSE-era JEEMAIN official archives"
+    },
+    {
+      "year": 2017,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "CBSE-era JEEMAIN official archives"
+    },
+    {
+      "year": 2018,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "CBSE-era JEEMAIN official archives"
+    },
+    {
+      "year": 2019,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2020,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2021,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2022,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2023,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2024,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    },
+    {
+      "year": 2025,
+      "papers_verified": 0,
+      "answer_keys_verified": 0,
+      "question_count_reviewed": 0,
+      "all_sessions_and_shifts_checked": false,
+      "status": "pending_verification",
+      "authority": "NTA"
+    }
+  ],
+  "historical_gap": "2015–2018 CBSE-era original PDFs require archive validation; do not substitute nonofficial mocks or claim missing year covered.",
+  "supplementary_sources": [
+    {
+      "url": "https://www.smartailabs.in/previous-year-papers/jee_main/",
+      "kind": "third-party index for leads only; each underlying archive must be verified"
+    },
+    {
+      "url": "https://engineering.careers360.com/articles/jee-main-question-papers",
+      "kind": "third-party index for leads only; not an official source"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>JEE Main 2015–2025 | PDF Window · PRIMEXA JELET</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f8ff;color:#132952;font:16px/1.55 system-ui,sans-serif}
+header{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 4%;background:#1745c7;color:#fff}
+header img{display:block;height:48px;width:auto;max-width:165px;object-fit:contain}header nav{display:flex;gap:12px;flex-wrap:wrap}header nav a{color:#fff}
+main{max-width:1250px;margin:auto;padding:20px}.hero{background:linear-gradient(115deg,#1745c7,#078aab);color:white;padding:25px;border-radius:20px}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.15;margin:4px 0}.notice{background:#fff2c6;border-left:5px solid #dca526;padding:14px;border-radius:9px;margin:18px 0}
+.year-picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin:20px 0}button{font:inherit;cursor:pointer;border:1px solid #b6c8e7;border-radius:10px;background:white;color:#163a78;padding:9px;font-weight:750}button[aria-pressed="true"]{background:#1745c7;color:white;border-color:#1745c7}
+.panel{background:white;border-radius:16px;padding:20px;box-shadow:0 3px 15px #12345719;margin:16px 0}
+a{color:#134ecb}.action{display:inline-block;padding:10px 16px;border-radius:9px;background:#1745c7;color:white;text-decoration:none;font-weight:750;margin:5px 8px 5px 0}
+.viewer{min-height:360px;display:grid;place-content:center;background:#f6f9fe;border:2px dashed #9aafd2;border-radius:12px;text-align:center;padding:18px}
+iframe{display:block;width:100%;height:min(75vh,850px);min-height:450px;border:1px solid #a6bcdd;border-radius:12px}
+ul{padding-left:23px}li{margin:5px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.panel{padding:15px}main{padding:12px}iframe{min-height:420px}}
+</style></head><body>
+<header><a href="https://primexalearning.in/" aria-label="PRIMEXA home" style="background:#fff;padding:5px 9px;border-radius:10px"><img src="https://primexalearning.in/logo-primexa.png" alt="Official PRIMEXA logo"></a>
+<nav><a href="index.html">JELET Home</a><a href="learning.html">Learning</a><a href="student.html">Students</a><a href="syllabus.html">Syllabus</a></nav></header>
+<main>
+<section class="hero"><p>PRIMEXA JELET · Historical Paper Library</p><h1>JEE Main Paper 1 — PDF Window</h1>
+<p>Mathematics, Physics &amp; Chemistry · Every year from 2015 to 2025 · Select a year to browse the source papers, dates and shifts.</p></section>
+<p class="notice"><strong>Verified source labels matter.</strong> The year links lead to external paper indexes. A year index does not mean every original PDF or answer key has been downloaded, checked or scanned. 2026 papers are deliberately excluded from this historical library.</p>
+<section class="panel" aria-label="Year selector"><h2>Choose examination year</h2><div class="year-picker" id="yearPicker"></div></section>
+<section class="grid">
+<div class="panel"><h2 id="selectedTitle">JEE Main</h2><p id="yearSummary"></p>
+<a id="archiveLink" class="action" target="_blank" rel="noopener noreferrer">Open year-wise question PDFs</a>
+<a href="https://jeemain.nta.nic.in/" class="action" target="_blank" rel="noopener noreferrer" style="background:#edf4ff;color:#163a78">Official NTA portal</a>
+<p id="reviewStatus" role="status" aria-live="polite"></p><div id="availablePdfs" aria-label="Available external PDF copies"></div>
+<p><strong>Question classification planned:</strong> Mathematics / Physics / Chemistry → JELET chapter → question number → paper date and shift → repeated years.</p>
+</div>
+<div class="panel"><h2>PDF review rules</h2><ul>
+<li>Include each available Paper 1 exam session, date and shift.</li>
+<li>Record the exact original examination year and paper.</li>
+<li>Use official answer keys to validate every answer.</li>
+<li>Retain duplicate questions and note all repeated years.</li>
+<li>JEE Main practice is supplementary JELET preparation, not a JELET previous-year paper.</li>
+</ul></div>
+</section>
+<section class="panel"><h2>Document viewer</h2>
+<p>Where a linked third-party copy has a readable PDF, select it to open the document below. These are research copies, not authenticated NTA/CBSE originals. Paper completeness and answers require separate verification. External sites may block embedding; use the direct-open link if so.</p>
+<div class="viewer" id="viewer"><p>No verified direct PDF selected yet. Use “Open year-wise question PDFs” to browse the source archive.</p></div>
+<p id="fallback" hidden><a id="openDirect" target="_blank" rel="noopener noreferrer">Open PDF directly in a new tab</a></p>
+</section>
+<section class="panel"><h2>Cross-exam question archive</h2><p><a href="math-papers.html">Mathematics JELET / WBJEE / JEE Advanced</a> · <a href="physics-papers.html">Physics</a> · <a href="chemistry-papers.html">Chemistry</a> · <a href="electrical-papers.html">Electrical &amp; Electronics (JELET)</a></p>
+<p>All extracted questions remain in a private editorial holder until source pages, chapter mapping and answer keys are checked. The mock test is not released yet.</p></section>
+</main><script type="module">
+const $=id=>document.getElementById(id);let entries=[],selected=null;
+function text(id,value){$(id).textContent=String(value)}
+function showPdf(doc){
+ const root=$('viewer');root.replaceChildren();$('fallback').hidden=true;
+ const url=doc?.url;
+ if(!url||!/^https:\/\/[a-z0-9.-]+\/[^\s]+\.pdf(?:[?#].*)?$/i.test(url)){
+  root.classList.add('viewer');
+  const p=document.createElement('p');p.textContent='No checked direct PDF link is registered. Open the year archive above.';root.append(p);return;
+ }
+ const frame=document.createElement('iframe');frame.title=doc.label+' — third-party hosted paper PDF';frame.src=url;frame.referrerPolicy='no-referrer';
+ root.classList.remove('viewer');root.append(frame);$('openDirect').href=url;$('fallback').hidden=false;
+}
+function render(year){
+ selected=entries.find(x=>x.year===year);if(!selected)return;
+ for(const b of $('yearPicker').querySelectorAll('button'))b.setAttribute('aria-pressed',String(Number(b.dataset.year)===year));
+ text('selectedTitle','JEE Main '+year+' — B.E./B.Tech Paper 1');
+ text('yearSummary','Year '+year+'. Find additional exam sessions, dates and shifts using the linked year-wise archive.');
+ text('reviewStatus','Question-audit status: '+selected.status+' · Fully verified official question PDFs: '+selected.official_question_pdf_urls.length+' · Questions chapter-tagged: '+selected.question_count_tagged);
+ $('archiveLink').href=selected.archive;
+ const list=$('availablePdfs');list.replaceChildren();
+ const copies=Array.isArray(selected.available_pdf_copies)?selected.available_pdf_copies.filter(x=>x.pdf_readable===true):[];
+ if(!copies.length){
+  const note=document.createElement('p');note.textContent='No directly readable PDF copy registered for this year yet. Use the year archive above.';list.append(note);
+  showPdf(null);return;
+ }
+ const intro=document.createElement('p');intro.textContent=copies.length+' third-party-hosted paper PDF copy/copies identified. Source pages and answer keys have NOT been fully audited.';list.append(intro);
+ copies.forEach((copy,i)=>{
+  const b=document.createElement('button');b.type='button';b.textContent='View PDF: '+copy.date+' · '+copy.shift;
+  b.style.margin='5px';b.onclick=()=>showPdf(copy);list.append(b);
+  const note=document.createElement('p');note.textContent=copy.provider+' · '+copy.source_quality+' · Answer key NOT verified';list.append(note);
+ });
+ showPdf(copies[0]);
+}
+try{
+ const response=await fetch('./jee-main-pdf-catalog.json',{cache:'no-store'});if(!response.ok)throw Error('Catalogue unavailable');
+ const data=await response.json();
+ if(data.exam!=='JEE Main'||!Array.isArray(data.years))throw Error('Invalid paper catalogue');
+ entries=data.years.filter(x=>Number.isInteger(x.year)&&x.year>=2015&&x.year<=2025&&/^https:\/\//.test(x.archive)).sort((a,b)=>b.year-a.year);
+ if(entries.length!==11)throw Error('Year coverage incomplete');
+ for(const entry of entries){
+ const b=document.createElement('button');b.type='button';b.dataset.year=String(entry.year);
+ b.textContent=String(entry.year);b.setAttribute('aria-pressed','false');b.onclick=()=>render(entry.year);$('yearPicker').append(b)}
+ render(2025);
+}catch(e){text('reviewStatus','The JEE Main catalogue could not be loaded. See the official NTA portal.');$('archiveLink').hidden=true}
+</script></body></html>
