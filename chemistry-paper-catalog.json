@@ -1,0 +1,349 @@
+{
+  "updated": "2026-12-13",
+  "subject": "Chemistry",
+  "description": "JELET Paper I Chemistry-containing question papers and supplementary WBJEE Physics & Chemistry plus JEE Advanced papers from 2015–2025.",
+  "limitations": [
+    "Strict 2015–2025 cutoff; nothing dated earlier than 2015.",
+    "JELET 2026 deliberately omitted as requested by the course owner.",
+    "JELET papers are full exam PDFs; WBJEE Physics & Chemistry and JEE Advanced papers contain other subjects.",
+    "JEE Main PDFs are not yet included.",
+    "Missing JELET examination years are not fabricated.",
+    "PDF files remain hosted by their examination authorities; they are not copied to the course site."
+  ],
+  "papers": [
+    {
+      "exam": "JEE Advanced",
+      "year": 2025,
+      "title": "JEE Advanced 2025 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2025,
+      "title": "JEE Advanced 2025 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2025,
+      "title": "JELET 2025 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/202512161802442791.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2025,
+      "title": "WBJEE 2025 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2025/12/20251222595727398.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2024,
+      "title": "JEE Advanced 2024 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2024_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2024,
+      "title": "JEE Advanced 2024 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2024_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2024,
+      "title": "JELET 2024 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024120234.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2024,
+      "title": "WBJEE 2024 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/12/2024121353.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2023,
+      "title": "JEE Advanced 2023 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2023_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2023,
+      "title": "JEE Advanced 2023 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2023_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2023,
+      "title": "JELET 2023 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111575-2.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2023,
+      "title": "WBJEE 2023 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2024/01/2024010970.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2022,
+      "title": "JEE Advanced 2022 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2022_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2022,
+      "title": "JEE Advanced 2022 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2022_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2022,
+      "title": "JELET 2022 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111591-3.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2022,
+      "title": "WBJEE 2022 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111596.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2021,
+      "title": "JEE Advanced 2021 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2021_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2021,
+      "title": "JEE Advanced 2021 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2021_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2021,
+      "title": "JELET 2021 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111536-1.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2020,
+      "title": "JEE Advanced 2020 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2020_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2020,
+      "title": "JEE Advanced 2020 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2020_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2020,
+      "title": "WBJEE 2020 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111570.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2019,
+      "title": "JEE Advanced 2019 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2019_1_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2019,
+      "title": "JEE Advanced 2019 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2019_2_English.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2019,
+      "title": "JELET 2019 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111582-1.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2019,
+      "title": "WBJEE 2019 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111547.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2018,
+      "title": "JEE Advanced 2018 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2018_1.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2018,
+      "title": "JEE Advanced 2018 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2018_2.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2018,
+      "title": "JELET 2018 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111538-1.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2017,
+      "title": "JEE Advanced 2017 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2017_1.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2017,
+      "title": "JEE Advanced 2017 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2017_2.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JELET",
+      "year": 2017,
+      "title": "JELET 2017 Engineering & Technology Paper I — Chemistry included",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111594.pdf",
+      "pdfType": "Official JELET Engineering/Technology paper containing Chemistry questions",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2016,
+      "title": "JEE Advanced 2016 — Paper 1 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2016_1.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2016,
+      "title": "JEE Advanced 2016 — Paper 2 (English)",
+      "url": "https://jeeadv.ac.in/past_qps/2016_2.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2015,
+      "title": "JEE Advanced 2015 — Paper 1",
+      "url": "https://jeeadv.ac.in/past_qps/2015_1.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "JEE Advanced",
+      "year": 2015,
+      "title": "JEE Advanced 2015 — Paper 2",
+      "url": "https://jeeadv.ac.in/past_qps/2015_2.pdf",
+      "pdfType": "Official JEE Advanced complete paper including Chemistry; supplementary advanced practice",
+      "official": true,
+      "subject": "Chemistry"
+    },
+    {
+      "exam": "WBJEE",
+      "year": 2015,
+      "title": "WBJEE 2015 Physics & Chemistry",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2023/11/2023111527-2.pdf",
+      "pdfType": "Official WBJEE Physics & Chemistry combined paper; supplementary Chemistry practice",
+      "official": true,
+      "subject": "Chemistry"
+    }
+  ],
+  "range": "2015–2025 only; 2026 intentionally excluded"
+}
